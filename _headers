@@ -1,0 +1,8 @@
+/feed.json
+  Access-Control-Allow-Origin: *
+  Content-Type: application/feed+json; charset=utf-8
+  Cache-Control: public, max-age=600
+/atom.xml
+  Access-Control-Allow-Origin: *
+  Content-Type: application/atom+xml; charset=utf-8
+  Cache-Control: public, max-age=600

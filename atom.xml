@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <title>Breakwater change feed</title>
+  <subtitle>Breaking changes in the APIs software depends on, found every day by diffing vendors’ published OpenAPI descriptions against the day before and reading their changelogs.</subtitle>
+  <id>https://hatemadi15.github.io/breakwater-feed/atom.xml</id>
+  <updated>2026-12-05T00:00:00Z</updated>
+  <author><name>Breakwater</name><uri>https://hatemadi15.github.io/breakwater-feed/</uri></author>
+  <generator>Breakwater</generator>
+  <link rel="self" type="application/atom+xml" href="https://hatemadi15.github.io/breakwater-feed/atom.xml"/>
+  <link rel="alternate" type="text/html" href="https://hatemadi15.github.io/breakwater-feed/"/>
+  <link rel="alternate" type="application/feed+json" href="https://hatemadi15.github.io/breakwater-feed/feed.json"/>
+  <icon>https://hatemadi15.github.io/breakwater-feed/favicon.svg</icon>
+  <entry>
+    <id>urn:breakwater:0c2f00d17393363f</id>
+    <title type="text">[Twilio] Twilio Notify end of life moves to October 31, 2027</title>
+    <updated>2026-11-18T00:00:00Z</updated>
+    <published>2026-11-18T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://hatemadi15.github.io/breakwater-feed/#c-0c2f00d17393363f"/>
+    <link rel="related" href="https://www.twilio.com/en-us/changelog/twilio-notify-end-of-life-timing-update"/>
+    <category term="twilio" label="Twilio"/>
+    <category term="changelog"/>
+    <content type="text">Twilio Notify’s end-of-life date has moved from January 31, 2027 to October 31, 2027.
+
+After October 31, 2027, requests to the Notify API will stop working, and push notifications and SMS sent through Notify won’t reach your users.
+
+For customers using SMS, we recommend moving to the Bulk Messaging API.
+
+For push notifications, the replacement is the new Push Notifications API, now in private beta</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:1370a4686a5b301f</id>
+    <title type="text">[Twilio] Segment Profile Sync Deletions and Null Trait Propagation is GA</title>
+    <updated>2026-11-09T00:00:00Z</updated>
+    <published>2026-11-09T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://hatemadi15.github.io/breakwater-feed/#c-1370a4686a5b301f"/>
+    <link rel="related" href="https://www.twilio.com/en-us/changelog/segment-profile-sync-deletions-and-null-trait-propagation-is-ga"/>
+    <category term="twilio" label="Twilio"/>
+    <category term="changelog"/>
+    <content type="text">### Key Features &amp; Updates
+
+-
+Automated Profile Deletions (Hard Deletes): Profile Sync Deletions automatically propagates profile deletion requests from Segment to the connected warehouse. This ensures that when a profile is permanently deleted in Segment (such as for a GDPR &quot;Right to be Forgotten&quot; request), all associated data in your Profile Sync tables is permanently removed. This encompasses a</content>
+  </entry>
+</feed>

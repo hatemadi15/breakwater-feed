@@ -1,0 +1,550 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "Breakwater change feed",
+ "home_page_url": "https://hatemadi15.github.io/breakwater-feed/",
+ "feed_url": "https://hatemadi15.github.io/breakwater-feed/feed.json",
+ "favicon": "https://hatemadi15.github.io/breakwater-feed/favicon.svg",
+ "description": "Breaking changes in the APIs software depends on, found every day by diffing vendors’ published OpenAPI descriptions against the day before and reading their changelogs.",
+ "authors": [
+  {
+   "name": "Breakwater",
+   "url": "https://hatemadi15.github.io/breakwater-feed/"
+  }
+ ],
+ "language": "en",
+ "items": [
+  {
+   "id": "urn:breakwater:f40fa3fa32030d3d",
+   "url": "https://hatemadi15.github.io/breakwater-feed/#c-f40fa3fa32030d3d",
+   "external_url": "https://docs.github.com/en/rest/about-the-rest-api/breaking-changes",
+   "title": "[GitHub] New values for `copilot_code_review_sources[].kind` in the response 200: CUSTOM_AGENT (exhaustive switches may break) (2 operations)",
+   "content_text": "New values for `copilot_code_review_sources[].kind` in the response 200: CUSTOM_AGENT (exhaustive switches may break)\nOperations: GET /repos/{owner}/{repo}/pulls/comments/{comment_id}, PATCH /repos/{owner}/{repo}/pulls/comments/{comment_id}",
+   "date_published": "2026-12-05T00:00:00Z",
+   "tags": [
+    "github",
+    "warning",
+    "openapi-diff"
+   ],
+   "_breakwater": {
+    "vendor": "github",
+    "severity": "warning",
+    "kind": "spec",
+    "entries": [
+     "f40fa3fa32030d3d",
+     "8087c31ff5000d9d"
+    ],
+    "operations": [
+     "GET /repos/{owner}/{repo}/pulls/comments/{comment_id}",
+     "PATCH /repos/{owner}/{repo}/pulls/comments/{comment_id}"
+    ]
+   }
+  },
+  {
+   "id": "urn:breakwater:34d2a92d7ab0b4cd",
+   "url": "https://hatemadi15.github.io/breakwater-feed/#c-34d2a92d7ab0b4cd",
+   "external_url": "https://docs.github.com/en/rest/about-the-rest-api/breaking-changes",
+   "title": "[GitHub] New values for `[].copilot_code_review_sources[].kind` in the response 200: CUSTOM_AGENT (exhaustive switches may break) (3 operations)",
+   "content_text": "New values for `[].copilot_code_review_sources[].kind` in the response 200: CUSTOM_AGENT (exhaustive switches may break)\nOperations: GET /repos/{owner}/{repo}/pulls/comments, GET /repos/{owner}/{repo}/pulls/{pull_number}/comments, GET /repos/{owner}/{repo}/pulls/{pull_number}/reviews/{review_id}/comments",
+   "date_published": "2026-12-05T00:00:00Z",
+   "tags": [
+    "github",
+    "warning",
+    "openapi-diff"
+   ],
+   "_breakwater": {
+    "vendor": "github",
+    "severity": "warning",
+    "kind": "spec",
+    "entries": [
+     "34d2a92d7ab0b4cd",
+     "eb5201564a94bc2b",
+     "328da8709bde77e5"
+    ],
+    "operations": [
+     "GET /repos/{owner}/{repo}/pulls/comments",
+     "GET /repos/{owner}/{repo}/pulls/{pull_number}/comments",
+     "GET /repos/{owner}/{repo}/pulls/{pull_number}/reviews/{review_id}/comments"
+    ]
+   }
+  },
+  {
+   "id": "urn:breakwater:885816fac0b77bb6",
+   "url": "https://hatemadi15.github.io/breakwater-feed/#c-885816fac0b77bb6",
+   "external_url": "https://docs.github.com/en/rest/about-the-rest-api/breaking-changes",
+   "title": "[GitHub] New values for `copilot_code_review_sources[].kind` in the response 201: CUSTOM_AGENT (exhaustive switches may break) (2 operations)",
+   "content_text": "New values for `copilot_code_review_sources[].kind` in the response 201: CUSTOM_AGENT (exhaustive switches may break)\nOperations: POST /repos/{owner}/{repo}/pulls/{pull_number}/comments/{comment_id}/replies, POST /repos/{owner}/{repo}/pulls/{pull_number}/comments",
+   "date_published": "2026-12-05T00:00:00Z",
+   "tags": [
+    "github",
+    "warning",
+    "openapi-diff"
+   ],
+   "_breakwater": {
+    "vendor": "github",
+    "severity": "warning",
+    "kind": "spec",
+    "entries": [
+     "885816fac0b77bb6",
+     "d59583d6bbf7087d"
+    ],
+    "operations": [
+     "POST /repos/{owner}/{repo}/pulls/{pull_number}/comments/{comment_id}/replies",
+     "POST /repos/{owner}/{repo}/pulls/{pull_number}/comments"
+    ]
+   }
+  },
+  {
+   "id": "urn:breakwater:f1cc6ed7636a2497",
+   "url": "https://hatemadi15.github.io/breakwater-feed/#c-f1cc6ed7636a2497",
+   "external_url": "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/",
+   "title": "[GitHub] Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+   "content_text": "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).\n\nThe post Claude Opus 4.8 (fast) deprecated on November 30, 2026 appeared first on The GitHub Blog.",
+   "summary": "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).\n\nThe post Claude Opus 4.8 (fast) deprecated on November 30, 2026 appeared first on Th",
+   "date_published": "2026-11-30T00:00:00Z",
+   "tags": [
+    "github",
+    "warning",
+    "changelog"
+   ],
+   "_breakwater": {
+    "vendor": "github",
+    "severity": "warning",
+    "kind": "changelog",
+    "entries": [
+     "f1cc6ed7636a2497"
+    ]
+   }
+  },
+  {
+   "id": "urn:breakwater:564aec3ebf154297",
+   "url": "https://hatemadi15.github.io/breakwater-feed/#c-564aec3ebf154297",
+   "external_url": "https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/",
+   "title": "[GitHub] Deprecating redirect URI fragments for OAuth and GitHub Apps",
+   "content_text": "Starting February 1, 2027, GitHub will reject OAuth authorization requests that use a redirect URI containing a URL fragment. If your app’s callback URL includes a fragment, remove it now to avoid di…\n\nThe post Deprecating redirect URI fragments for OAuth and GitHub Apps appeared first on The GitHub Blog.",
+   "summary": "Starting February 1, 2027, GitHub will reject OAuth authorization requests that use a redirect URI containing a URL fragment. If your app’s callback URL includes a fragment, remove it now to avoid di…\n\nThe post Deprecating redirect URI fragments for OAuth and GitHub Apps appeared",
+   "date_published": "2026-11-30T00:00:00Z",
+   "tags": [
+    "github",
+    "warning",
+    "changelog"
+   ],
+   "_breakwater": {
+    "vendor": "github",
+    "severity": "warning",
+    "kind": "changelog",
+    "entries": [
+     "564aec3ebf154297"
+    ]
+   }
+  },
+  {
+   "id": "urn:breakwater:0c2f00d17393363f",
+   "url": "https://hatemadi15.github.io/breakwater-feed/#c-0c2f00d17393363f",
+   "external_url": "https://www.twilio.com/en-us/changelog/twilio-notify-end-of-life-timing-update",
+   "title": "[Twilio] Twilio Notify end of life moves to October 31, 2027",
+   "content_text": "Twilio Notify’s end-of-life date has moved from January 31, 2027 to October 31, 2027.\n\nAfter October 31, 2027, requests to the Notify API will stop working, and push notifications and SMS sent through Notify won’t reach your users.\n\nFor customers using SMS, we recommend moving to the Bulk Messaging API.\n\nFor push notifications, the replacement is the new Push Notifications API, now in private beta",
+   "summary": "Twilio Notify’s end-of-life date has moved from January 31, 2027 to October 31, 2027.\n\nAfter October 31, 2027, requests to the Notify API will stop working, and push notifications and SMS sent through Notify won’t reach your users.\n\nFor customers using SMS, we recommend moving to",
+   "date_published": "2026-11-18T00:00:00Z",
+   "tags": [
+    "twilio",
+    "breaking",
+    "changelog"
+   ],
+   "_breakwater": {
+    "vendor": "twilio",
+    "severity": "breaking",
+    "kind": "changelog",
+    "entries": [
+     "0c2f00d17393363f"
+    ]
+   }
+  },
+  {
+   "id": "urn:breakwater:b284680d713d07fd",
+   "url": "https://hatemadi15.github.io/breakwater-feed/#c-b284680d713d07fd",
+   "external_url": "https://www.twilio.com/en-us/changelog/whatsapp-display-name-update",
+   "title": "[Twilio] WhatsApp Sender Display Name Updates in Console and API",
+   "content_text": "You can now update the display name of your WhatsApp sender in the Twilio Console, for the first time, and through the WhatsApp Senders API. You no longer need to contact Twilio Support.\n\nIn the Console, go to the Business profile information tab for your WhatsApp sender and edit the name. Twilio submits it to Meta for review and registers it automatically once approved. Allow at least 30 minutes ",
+   "summary": "You can now update the display name of your WhatsApp sender in the Twilio Console, for the first time, and through the WhatsApp Senders API. You no longer need to contact Twilio Support.\n\nIn the Console, go to the Business profile information tab for your WhatsApp sender and edit",
+   "date_published": "2026-11-18T00:00:00Z",
+   "tags": [
+    "twilio",
+    "warning",
+    "changelog"
+   ],
+   "_breakwater": {
+    "vendor": "twilio",
+    "severity": "warning",
+    "kind": "changelog",
+    "entries": [
+     "b284680d713d07fd"
+    ]
+   }
+  },
+  {
+   "id": "urn:breakwater:1370a4686a5b301f",
+   "url": "https://hatemadi15.github.io/breakwater-feed/#c-1370a4686a5b301f",
+   "external_url": "https://www.twilio.com/en-us/changelog/segment-profile-sync-deletions-and-null-trait-propagation-is-ga",
+   "title": "[Twilio] Segment Profile Sync Deletions and Null Trait Propagation is GA",
+   "content_text": "### Key Features & Updates\n\n-\nAutomated Profile Deletions (Hard Deletes): Profile Sync Deletions automatically propagates profile deletion requests from Segment to the connected warehouse. This ensures that when a profile is permanently deleted in Segment (such as for a GDPR \"Right to be Forgotten\" request), all associated data in your Profile Sync tables is permanently removed. This encompasses a",
+   "summary": "### Key Features & Updates\n\n-\nAutomated Profile Deletions (Hard Deletes): Profile Sync Deletions automatically propagates profile deletion requests from Segment to the connected warehouse. This ensures that when a profile is permanently deleted in Segment (such as for a GDPR \"Rig",
+   "date_published": "2026-11-09T00:00:00Z",
+   "tags": [
+    "twilio",
+    "breaking",
+    "changelog"
+   ],
+   "_breakwater": {
+    "vendor": "twilio",
+    "severity": "breaking",
+    "kind": "changelog",
+    "entries": [
+     "1370a4686a5b301f"
+    ]
+   }
+  },
+  {
+   "id": "urn:breakwater:1bd21a1287b25db4",
+   "url": "https://hatemadi15.github.io/breakwater-feed/#c-1bd21a1287b25db4",
+   "external_url": "https://www.twilio.com/en-us/changelog/verify-events-to-ga",
+   "title": "[Twilio] Verify Events is now GA",
+   "content_text": "Changes:\n\n- GA release with all fixes for beta customer-reported bugs, no new functionality was introduced.\n\n- Attempt DLR Event type was deprecated as part of this release on September 21, 2026. The same deprecation also covered stopping the DLR status updates in Verify Events. See the changelog announcement.",
+   "summary": "Changes:\n\n- GA release with all fixes for beta customer-reported bugs, no new functionality was introduced.\n\n- Attempt DLR Event type was deprecated as part of this release on September 21, 2026. The same deprecation also covered stopping the DLR status updates in Verify Events. ",
+   "date_published": "2026-11-04T00:00:00Z",
+   "tags": [
+    "twilio",
+    "warning",
+    "changelog"
+   ],
+   "_breakwater": {
+    "vendor": "twilio",
+    "severity": "warning",
+    "kind": "changelog",
+    "entries": [
+     "1bd21a1287b25db4"
+    ]
+   }
+  }
+ ],
+ "_breakwater": {
+  "version": 1,
+  "title": "Breakwater change feed",
+  "generated": "2026-12-07T15:11:51.063Z",
+  "windowDays": 90,
+  "sources": [
+   {
+    "id": "stripe",
+    "vendor": "stripe",
+    "kind": "spec",
+    "url": "https://raw.githubusercontent.com/stripe/openapi/master/openapi/spec3.json",
+    "name": "Stripe API (OpenAPI)",
+    "lastFetched": "2026-12-07T15:11:51.063Z",
+    "version": "2026-09-30.endive"
+   },
+   {
+    "id": "github-rest",
+    "vendor": "github",
+    "kind": "spec",
+    "url": "https://raw.githubusercontent.com/github/rest-api-description/main/descriptions/api.github.com/api.github.com.json",
+    "name": "GitHub REST API (OpenAPI)",
+    "lastFetched": "2026-12-07T15:11:51.063Z",
+    "lastChanged": "2026-12-05T13:46:35.464Z",
+    "version": "1.1.4"
+   },
+   {
+    "id": "twilio-api-v2010",
+    "vendor": "twilio",
+    "kind": "spec",
+    "url": "https://raw.githubusercontent.com/twilio/twilio-oai/main/spec/json/twilio_api_v2010.json",
+    "name": "Twilio API v2010 (OpenAPI)",
+    "lastFetched": "2026-12-07T15:11:51.063Z",
+    "lastChanged": "2026-12-04T05:35:45.122Z",
+    "version": "1.0.0"
+   },
+   {
+    "id": "twilio-messaging-v1",
+    "vendor": "twilio",
+    "kind": "spec",
+    "url": "https://raw.githubusercontent.com/twilio/twilio-oai/main/spec/json/twilio_messaging_v1.json",
+    "name": "Twilio Messaging v1 (OpenAPI)",
+    "lastFetched": "2026-12-07T15:11:51.063Z",
+    "lastChanged": "2026-12-04T05:35:45.122Z",
+    "version": "1.0.0"
+   },
+   {
+    "id": "openai",
+    "vendor": "openai",
+    "kind": "spec",
+    "url": "https://raw.githubusercontent.com/openai/openai-openapi/master/openapi.yaml",
+    "name": "OpenAI API (OpenAPI)",
+    "lastFetched": "2026-12-07T15:11:51.063Z",
+    "lastChanged": "2026-12-06T13:57:43.574Z",
+    "version": "2.3.0"
+   },
+   {
+    "id": "github-changelog",
+    "vendor": "github",
+    "kind": "changelog",
+    "url": "https://github.blog/changelog/feed/",
+    "name": "GitHub changelog",
+    "lastFetched": "2026-12-07T15:11:51.063Z",
+    "lastChanged": "2026-12-03T04:21:24.112Z"
+   },
+   {
+    "id": "twilio-changelog",
+    "vendor": "twilio",
+    "kind": "changelog",
+    "url": "https://www.twilio.com/en-us/changelog/feed",
+    "name": "Twilio changelog",
+    "lastFetched": "2026-12-07T15:11:51.063Z",
+    "lastChanged": "2026-12-03T04:21:24.112Z"
+   },
+   {
+    "id": "stripe-changelog",
+    "vendor": "stripe",
+    "kind": "changelog",
+    "url": "https://docs.stripe.com/changelog",
+    "name": "Stripe changelog",
+    "lastFetched": "2026-12-07T15:11:51.063Z"
+   },
+   {
+    "id": "anthropic-release-notes",
+    "vendor": "anthropic",
+    "kind": "changelog",
+    "url": "https://platform.claude.com/docs/en/release-notes/api",
+    "name": "Claude API release notes",
+    "lastFetched": "2026-12-07T15:11:51.063Z",
+    "lastChanged": "2026-12-05T13:46:35.464Z"
+   }
+  ],
+  "entries": [
+   {
+    "id": "f40fa3fa32030d3d",
+    "date": "2026-12-05",
+    "vendor": "github",
+    "source": "github-rest",
+    "kind": "spec",
+    "severity": "warning",
+    "title": "GET /repos/{owner}/{repo}/pulls/comments/{comment_id}: New values for `copilot_code_review_sources[].kind` in the response 200: CUSTOM_AGENT (exhaustive switches may break)",
+    "url": "https://docs.github.com/en/rest/about-the-rest-api/breaking-changes",
+    "spec": {
+     "kind": "response-enum-added",
+     "method": "GET",
+     "path": "/repos/{owner}/{repo}/pulls/comments/{comment_id}",
+     "location": "/paths/~1repos~1{owner}~1{repo}~1pulls~1comments~1{comment_id}/get/responses/200/content/application~1json/schema/properties/copilot_code_review_sources/items/properties/kind",
+     "name": "kind",
+     "after": [
+      "CUSTOM_AGENT"
+     ],
+     "confidence": "high",
+     "versionBefore": "1.1.4",
+     "versionAfter": "1.1.4"
+    }
+   },
+   {
+    "id": "34d2a92d7ab0b4cd",
+    "date": "2026-12-05",
+    "vendor": "github",
+    "source": "github-rest",
+    "kind": "spec",
+    "severity": "warning",
+    "title": "GET /repos/{owner}/{repo}/pulls/comments: New values for `[].copilot_code_review_sources[].kind` in the response 200: CUSTOM_AGENT (exhaustive switches may break)",
+    "url": "https://docs.github.com/en/rest/about-the-rest-api/breaking-changes",
+    "spec": {
+     "kind": "response-enum-added",
+     "method": "GET",
+     "path": "/repos/{owner}/{repo}/pulls/comments",
+     "location": "/paths/~1repos~1{owner}~1{repo}~1pulls~1comments/get/responses/200/content/application~1json/schema/items/properties/copilot_code_review_sources/items/properties/kind",
+     "name": "kind",
+     "after": [
+      "CUSTOM_AGENT"
+     ],
+     "confidence": "high",
+     "versionBefore": "1.1.4",
+     "versionAfter": "1.1.4"
+    }
+   },
+   {
+    "id": "eb5201564a94bc2b",
+    "date": "2026-12-05",
+    "vendor": "github",
+    "source": "github-rest",
+    "kind": "spec",
+    "severity": "warning",
+    "title": "GET /repos/{owner}/{repo}/pulls/{pull_number}/comments: New values for `[].copilot_code_review_sources[].kind` in the response 200: CUSTOM_AGENT (exhaustive switches may break)",
+    "url": "https://docs.github.com/en/rest/about-the-rest-api/breaking-changes",
+    "spec": {
+     "kind": "response-enum-added",
+     "method": "GET",
+     "path": "/repos/{owner}/{repo}/pulls/{pull_number}/comments",
+     "location": "/paths/~1repos~1{owner}~1{repo}~1pulls~1{pull_number}~1comments/get/responses/200/content/application~1json/schema/items/properties/copilot_code_review_sources/items/properties/kind",
+     "name": "kind",
+     "after": [
+      "CUSTOM_AGENT"
+     ],
+     "confidence": "high",
+     "versionBefore": "1.1.4",
+     "versionAfter": "1.1.4"
+    }
+   },
+   {
+    "id": "328da8709bde77e5",
+    "date": "2026-12-05",
+    "vendor": "github",
+    "source": "github-rest",
+    "kind": "spec",
+    "severity": "warning",
+    "title": "GET /repos/{owner}/{repo}/pulls/{pull_number}/reviews/{review_id}/comments: New values for `[].copilot_code_review_sources[].kind` in the response 200: CUSTOM_AGENT (exhaustive switches may break)",
+    "url": "https://docs.github.com/en/rest/about-the-rest-api/breaking-changes",
+    "spec": {
+     "kind": "response-enum-added",
+     "method": "GET",
+     "path": "/repos/{owner}/{repo}/pulls/{pull_number}/reviews/{review_id}/comments",
+     "location": "/paths/~1repos~1{owner}~1{repo}~1pulls~1{pull_number}~1reviews~1{review_id}~1comments/get/responses/200/content/application~1json/schema/items/properties/copilot_code_review_sources/items/properties/kind",
+     "name": "kind",
+     "after": [
+      "CUSTOM_AGENT"
+     ],
+     "confidence": "high",
+     "versionBefore": "1.1.4",
+     "versionAfter": "1.1.4"
+    }
+   },
+   {
+    "id": "8087c31ff5000d9d",
+    "date": "2026-12-05",
+    "vendor": "github",
+    "source": "github-rest",
+    "kind": "spec",
+    "severity": "warning",
+    "title": "PATCH /repos/{owner}/{repo}/pulls/comments/{comment_id}: New values for `copilot_code_review_sources[].kind` in the response 200: CUSTOM_AGENT (exhaustive switches may break)",
+    "url": "https://docs.github.com/en/rest/about-the-rest-api/breaking-changes",
+    "spec": {
+     "kind": "response-enum-added",
+     "method": "PATCH",
+     "path": "/repos/{owner}/{repo}/pulls/comments/{comment_id}",
+     "location": "/paths/~1repos~1{owner}~1{repo}~1pulls~1comments~1{comment_id}/patch/responses/200/content/application~1json/schema/properties/copilot_code_review_sources/items/properties/kind",
+     "name": "kind",
+     "after": [
+      "CUSTOM_AGENT"
+     ],
+     "confidence": "high",
+     "versionBefore": "1.1.4",
+     "versionAfter": "1.1.4"
+    }
+   },
+   {
+    "id": "885816fac0b77bb6",
+    "date": "2026-12-05",
+    "vendor": "github",
+    "source": "github-rest",
+    "kind": "spec",
+    "severity": "warning",
+    "title": "POST /repos/{owner}/{repo}/pulls/{pull_number}/comments/{comment_id}/replies: New values for `copilot_code_review_sources[].kind` in the response 201: CUSTOM_AGENT (exhaustive switches may break)",
+    "url": "https://docs.github.com/en/rest/about-the-rest-api/breaking-changes",
+    "spec": {
+     "kind": "response-enum-added",
+     "method": "POST",
+     "path": "/repos/{owner}/{repo}/pulls/{pull_number}/comments/{comment_id}/replies",
+     "location": "/paths/~1repos~1{owner}~1{repo}~1pulls~1{pull_number}~1comments~1{comment_id}~1replies/post/responses/201/content/application~1json/schema/properties/copilot_code_review_sources/items/properties/kind",
+     "name": "kind",
+     "after": [
+      "CUSTOM_AGENT"
+     ],
+     "confidence": "high",
+     "versionBefore": "1.1.4",
+     "versionAfter": "1.1.4"
+    }
+   },
+   {
+    "id": "d59583d6bbf7087d",
+    "date": "2026-12-05",
+    "vendor": "github",
+    "source": "github-rest",
+    "kind": "spec",
+    "severity": "warning",
+    "title": "POST /repos/{owner}/{repo}/pulls/{pull_number}/comments: New values for `copilot_code_review_sources[].kind` in the response 201: CUSTOM_AGENT (exhaustive switches may break)",
+    "url": "https://docs.github.com/en/rest/about-the-rest-api/breaking-changes",
+    "spec": {
+     "kind": "response-enum-added",
+     "method": "POST",
+     "path": "/repos/{owner}/{repo}/pulls/{pull_number}/comments",
+     "location": "/paths/~1repos~1{owner}~1{repo}~1pulls~1{pull_number}~1comments/post/responses/201/content/application~1json/schema/properties/copilot_code_review_sources/items/properties/kind",
+     "name": "kind",
+     "after": [
+      "CUSTOM_AGENT"
+     ],
+     "confidence": "high",
+     "versionBefore": "1.1.4",
+     "versionAfter": "1.1.4"
+    }
+   },
+   {
+    "id": "f1cc6ed7636a2497",
+    "date": "2026-11-30",
+    "vendor": "github",
+    "source": "github-changelog",
+    "kind": "changelog",
+    "severity": "warning",
+    "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+    "url": "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/",
+    "summary": "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).\n\nThe post Claude Opus 4.8 (fast) deprecated on November 30, 2026 appeared first on The GitHub Blog."
+   },
+   {
+    "id": "564aec3ebf154297",
+    "date": "2026-11-30",
+    "vendor": "github",
+    "source": "github-changelog",
+    "kind": "changelog",
+    "severity": "warning",
+    "title": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
+    "url": "https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/",
+    "summary": "Starting February 1, 2027, GitHub will reject OAuth authorization requests that use a redirect URI containing a URL fragment. If your app’s callback URL includes a fragment, remove it now to avoid di…\n\nThe post Deprecating redirect URI fragments for OAuth and GitHub Apps appeared first on The GitHub Blog."
+   },
+   {
+    "id": "0c2f00d17393363f",
+    "date": "2026-11-18",
+    "vendor": "twilio",
+    "source": "twilio-changelog",
+    "kind": "changelog",
+    "severity": "breaking",
+    "title": "Twilio Notify end of life moves to October 31, 2027",
+    "url": "https://www.twilio.com/en-us/changelog/twilio-notify-end-of-life-timing-update",
+    "summary": "Twilio Notify’s end-of-life date has moved from January 31, 2027 to October 31, 2027.\n\nAfter October 31, 2027, requests to the Notify API will stop working, and push notifications and SMS sent through Notify won’t reach your users.\n\nFor customers using SMS, we recommend moving to the Bulk Messaging API.\n\nFor push notifications, the replacement is the new Push Notifications API, now in private beta"
+   },
+   {
+    "id": "b284680d713d07fd",
+    "date": "2026-11-18",
+    "vendor": "twilio",
+    "source": "twilio-changelog",
+    "kind": "changelog",
+    "severity": "warning",
+    "title": "WhatsApp Sender Display Name Updates in Console and API",
+    "url": "https://www.twilio.com/en-us/changelog/whatsapp-display-name-update",
+    "summary": "You can now update the display name of your WhatsApp sender in the Twilio Console, for the first time, and through the WhatsApp Senders API. You no longer need to contact Twilio Support.\n\nIn the Console, go to the Business profile information tab for your WhatsApp sender and edit the name. Twilio submits it to Meta for review and registers it automatically once approved. Allow at least 30 minutes "
+   },
+   {
+    "id": "1370a4686a5b301f",
+    "date": "2026-11-09",
+    "vendor": "twilio",
+    "source": "twilio-changelog",
+    "kind": "changelog",
+    "severity": "breaking",
+    "title": "Segment Profile Sync Deletions and Null Trait Propagation is GA",
+    "url": "https://www.twilio.com/en-us/changelog/segment-profile-sync-deletions-and-null-trait-propagation-is-ga",
+    "summary": "### Key Features & Updates\n\n-\nAutomated Profile Deletions (Hard Deletes): Profile Sync Deletions automatically propagates profile deletion requests from Segment to the connected warehouse. This ensures that when a profile is permanently deleted in Segment (such as for a GDPR \"Right to be Forgotten\" request), all associated data in your Profile Sync tables is permanently removed. This encompasses a"
+   },
+   {
+    "id": "1bd21a1287b25db4",
+    "date": "2026-11-04",
+    "vendor": "twilio",
+    "source": "twilio-changelog",
+    "kind": "changelog",
+    "severity": "warning",
+    "title": "Verify Events is now GA",
+    "url": "https://www.twilio.com/en-us/changelog/verify-events-to-ga",
+    "summary": "Changes:\n\n- GA release with all fixes for beta customer-reported bugs, no new functionality was introduced.\n\n- Attempt DLR Event type was deprecated as part of this release on September 21, 2026. The same deprecation also covered stopping the DLR status updates in Verify Events. See the changelog announcement."
+   }
+  ]
+ }
+}
