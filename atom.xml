@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>Breakwater change feed</title>
   <subtitle>Breaking changes in the APIs software depends on, found every day by diffing vendors’ published OpenAPI descriptions against the day before and reading their changelogs.</subtitle>
-  <id>https://hatemadi15.github.io/breakwater-feed/atom.xml</id>
+  <id>http://hatemmadi.me/breakwater-feed/atom.xml</id>
   <updated>2026-12-05T00:00:00Z</updated>
-  <author><name>Breakwater</name><uri>https://hatemadi15.github.io/breakwater-feed/</uri></author>
+  <author><name>Breakwater</name><uri>http://hatemmadi.me/breakwater-feed/</uri></author>
   <generator>Breakwater</generator>
-  <link rel="self" type="application/atom+xml" href="https://hatemadi15.github.io/breakwater-feed/atom.xml"/>
-  <link rel="alternate" type="text/html" href="https://hatemadi15.github.io/breakwater-feed/"/>
-  <link rel="alternate" type="application/feed+json" href="https://hatemadi15.github.io/breakwater-feed/feed.json"/>
-  <icon>https://hatemadi15.github.io/breakwater-feed/favicon.svg</icon>
+  <link rel="self" type="application/atom+xml" href="http://hatemmadi.me/breakwater-feed/atom.xml"/>
+  <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/"/>
+  <link rel="alternate" type="application/feed+json" href="http://hatemmadi.me/breakwater-feed/feed.json"/>
+  <icon>http://hatemmadi.me/breakwater-feed/favicon.svg</icon>
   <entry>
     <id>urn:breakwater:0c2f00d17393363f</id>
     <title type="text">[Twilio] Twilio Notify end of life moves to October 31, 2027</title>
     <updated>2026-11-18T00:00:00Z</updated>
     <published>2026-11-18T00:00:00Z</published>
-    <link rel="alternate" type="text/html" href="https://hatemadi15.github.io/breakwater-feed/#c-0c2f00d17393363f"/>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-0c2f00d17393363f"/>
     <link rel="related" href="https://www.twilio.com/en-us/changelog/twilio-notify-end-of-life-timing-update"/>
     <category term="twilio" label="Twilio"/>
     <category term="changelog"/>
@@ -32,7 +32,7 @@ For push notifications, the replacement is the new Push Notifications API, now i
     <title type="text">[Twilio] Segment Profile Sync Deletions and Null Trait Propagation is GA</title>
     <updated>2026-11-09T00:00:00Z</updated>
     <published>2026-11-09T00:00:00Z</published>
-    <link rel="alternate" type="text/html" href="https://hatemadi15.github.io/breakwater-feed/#c-1370a4686a5b301f"/>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-1370a4686a5b301f"/>
     <link rel="related" href="https://www.twilio.com/en-us/changelog/segment-profile-sync-deletions-and-null-trait-propagation-is-ga"/>
     <category term="twilio" label="Twilio"/>
     <category term="changelog"/>
