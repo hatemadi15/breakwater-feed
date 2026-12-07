@@ -83,6 +83,7 @@ ol.changes { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; 
 .ops li { overflow-wrap: anywhere; }
 .permalink { position: absolute; top: 12px; right: 14px; color: var(--muted); text-decoration: none; font-weight: 700; opacity: .5; }
 .permalink:hover, .permalink:focus { opacity: 1; }
+.held { margin: 8px 0 0; color: var(--muted); font-size: 14px; }
 .empty { padding: 28px; text-align: center; color: var(--muted); background: var(--panel); border: 1px dashed var(--line); border-radius: var(--radius); }
 h2 { font-size: 20px; margin: 40px 0 12px; letter-spacing: -.01em; }
 .table-wrap { overflow-x: auto; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); }
@@ -111,37 +112,287 @@ footer p { margin: 6px 0; }
 </header>
 <main class="wrap">
   <div class="stats" role="list">
-    <div class="stat breaking" role="listitem"><b>2</b><span>breaking changes</span></div>
-    <div class="stat warning" role="listitem"><b>7</b><span>warnings</span></div>
-    <div class="stat" role="listitem"><b>2</b><span>vendors with changes</span></div>
-    <div class="stat" role="listitem"><b>9</b><span>sources watched daily</span></div>
+    <div class="stat breaking" role="listitem"><b>78</b><span>breaking changes</span></div>
+    <div class="stat warning" role="listitem"><b>92</b><span>warnings</span></div>
+    <div class="stat" role="listitem"><b>3</b><span>vendors with changes</span></div>
+    <div class="stat" role="listitem"><b>12</b><span>sources watched daily</span></div>
   </div>
   <div class="controls" role="search">
     <input id="q" type="search" placeholder="Filter: an endpoint, a field, a vendor…" autocomplete="off" aria-label="Filter changes">
-    <div class="chips" aria-label="Vendors"><button type="button" class="chip" data-filter-vendor="github" aria-pressed="false">GitHub</button><button type="button" class="chip" data-filter-vendor="twilio" aria-pressed="false">Twilio</button></div>
+    <div class="chips" aria-label="Vendors"><button type="button" class="chip" data-filter-vendor="github" aria-pressed="false">GitHub</button><button type="button" class="chip" data-filter-vendor="shopify" aria-pressed="false">Shopify</button><button type="button" class="chip" data-filter-vendor="twilio" aria-pressed="false">Twilio</button></div>
     <label class="toggle"><input id="only-breaking" type="checkbox"> breaking only</label>
   </div>
-  <p class="muted" style="color:var(--muted);font-size:14px;margin:0">Last 90 days · updated 2026-12-07 15:31 UTC · identical changes across operations are grouped; <a href="feed.json">feed.json</a> lists every one.</p>
+  <p class="muted" style="color:var(--muted);font-size:14px;margin:0">Last 90 days, and changes scheduled within the next 120 days · updated 2026-12-07 18:22 UTC · identical changes across operations are grouped; <a href="feed-all.json">feed-all.json</a> lists every one.</p>
+  <p class="held">Only in <a href="feed-all.json">feed-all.json</a>, and matched by <code>breakwater feed check</code>: 1,111 GitHub changes scheduled for 2026-04-01 and 2026-07-01, more than 90 days past their date and not made yet.</p>
+
   <div id="timeline">
-<section class="day" aria-labelledby="d-2026-12-05"><h3 id="d-2026-12-05"><time datetime="2026-12-05">Sat, Dec 5, 2026</time> <span class="n">3 changes</span></h3><ol class="changes"><li class="change" id="c-f40fa3fa32030d3d" data-vendor="github" data-severity="warning" data-text="github new values for `copilot_code_review_sources[].kind` in the response 200: custom_agent (exhaustive switches may break) get /repos/{owner}/{repo}/pulls/comments/{comment_id} patch /repos/{owner}/{repo}/pulls/comments/{comment_id}">
+<section class="day" aria-labelledby="d-2026-12-07"><h3 id="d-2026-12-07"><time datetime="2026-12-07">Mon, Dec 7, 2026</time> <span class="n">41 changes</span></h3><ol class="changes"><li class="change" id="c-c384f449dbbdebe2" data-vendor="shopify" data-severity="breaking" data-text="shopify enum value 'metaobjectadminaccess.private' was removed (it was deprecated: use merchant_read instead. removed in api version 2027-01.) (shopify admin graphql api 2026-10 → 2027-01)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-10 → 2027-01</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum value 'MetaobjectAdminAccess.PRIVATE' was removed (it was deprecated: Use MERCHANT_READ instead. Removed in API version 2027-01.) (Shopify Admin GraphQL API 2026-10 → 2027-01)</a></p>
+  <p class="summary">Use MERCHANT_READ instead. Removed in API version 2027-01.</p>
+  <a class="permalink" href="#c-c384f449dbbdebe2" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-5103d57371fc4d4e" data-vendor="shopify" data-severity="breaking" data-text="shopify enum value 'metaobjectadminaccess.public_read' was removed (it was deprecated: use merchant_read instead. removed in api version 2027-01.) (shopify admin graphql api 2026-10 → 2027-01)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-10 → 2027-01</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum value 'MetaobjectAdminAccess.PUBLIC_READ' was removed (it was deprecated: Use MERCHANT_READ instead. Removed in API version 2027-01.) (Shopify Admin GraphQL API 2026-10 → 2027-01)</a></p>
+  <p class="summary">Use MERCHANT_READ instead. Removed in API version 2027-01.</p>
+  <a class="permalink" href="#c-5103d57371fc4d4e" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-76577735fb473331" data-vendor="shopify" data-severity="breaking" data-text="shopify field 'mutation.marketcurrencysettingsupdate' was removed (it was deprecated: use `marketcreate` and `marketupdate` for creating and updating market currency settings, respectively. removed in api version 2027-01.) (shopify admin graphql api 2026-10 → 2027-01)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-10 → 2027-01</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Field 'Mutation.marketCurrencySettingsUpdate' was removed (it was deprecated: Use <code>marketCreate</code> and <code>marketUpdate</code> for creating and updating market currency settings, respectively. Removed in API version 2027-01.) (Shopify Admin GraphQL API 2026-10 → 2027-01)</a></p>
+  <p class="summary">Use <code>marketCreate</code> and <code>marketUpdate</code> for creating and updating
+market currency settings, respectively. Removed in API version 2027-01.
+</p>
+  <a class="permalink" href="#c-76577735fb473331" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-dbd4a17bca0e04a5" data-vendor="shopify" data-severity="breaking" data-text="shopify field 'queryroot.automaticdiscounts' was removed (it was deprecated: use `automaticdiscountnodes` instead. this will be removed in 2027-01.) (shopify admin graphql api 2026-10 → 2027-01)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-10 → 2027-01</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Field 'QueryRoot.automaticDiscounts' was removed (it was deprecated: Use <code>automaticDiscountNodes</code> instead. This will be removed in 2027-01.) (Shopify Admin GraphQL API 2026-10 → 2027-01)</a></p>
+  <p class="summary">Use <code>automaticDiscountNodes</code> instead. This will be removed in 2027-01.</p>
+  <a class="permalink" href="#c-dbd4a17bca0e04a5" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-fc0ec2beb73a372c" data-vendor="shopify" data-severity="breaking" data-text="shopify field 'standardmetaobjectdefinitionfieldtemplate.visibletostorefrontapi' was removed (it was deprecated: access control at the metaobject field definition level is deprecated and will be removed in 2027-01. use the access field on the definition instead.) (shopify admin graphql api 2026-10 → 2027-01)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-10 → 2027-01</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Field 'StandardMetaobjectDefinitionFieldTemplate.visibleToStorefrontApi' was removed (it was deprecated: Access control at the metaobject field definition level is deprecated and will be removed in 2027-01. Use the access field on the definition instead.) (Shopify Admin GraphQL API 2026-10 → 2027-01)</a></p>
+  <p class="summary">Access control at the metaobject field definition level is deprecated and will be removed in 2027-01. Use the access field on the definition instead.</p>
+  <a class="permalink" href="#c-fc0ec2beb73a372c" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-da97bec69da4d479" data-vendor="shopify" data-severity="breaking" data-text="shopify input field 'collectionsourceinclusionconditioninput.metafieldinteger' was removed (it was deprecated: use `metafieldint` instead. integer metafields support values beyond the range of graphql's 32-bit `int`. removed as of the 2027-01 release.) (shopify admin graphql api 2026-10 → 2027-01)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-10 → 2027-01</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Input field 'CollectionSourceInclusionConditionInput.metafieldInteger' was removed (it was deprecated: Use <code>metafieldInt</code> instead. Integer metafields support values beyond the range of GraphQL's 32-bit <code>Int</code>. Removed as of the 2027-01 release.) (Shopify Admin GraphQL API 2026-10 → 2027-01)</a></p>
+  
+  <a class="permalink" href="#c-da97bec69da4d479" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-99b8673e231e1a4b" data-vendor="shopify" data-severity="breaking" data-text="shopify input field 'collectionsourceinclusionconditionupdateinput.metafieldinteger' was removed (it was deprecated: use `metafieldint` instead. integer metafields support values beyond the range of graphql's 32-bit `int`. removed as of the 2027-01 release.) (shopify admin graphql api 2026-10 → 2027-01)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-10 → 2027-01</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Input field 'CollectionSourceInclusionConditionUpdateInput.metafieldInteger' was removed (it was deprecated: Use <code>metafieldInt</code> instead. Integer metafields support values beyond the range of GraphQL's 32-bit <code>Int</code>. Removed as of the 2027-01 release.) (Shopify Admin GraphQL API 2026-10 → 2027-01)</a></p>
+  
+  <a class="permalink" href="#c-99b8673e231e1a4b" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-30197116caa78066" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'collectionsourceinclusionconditionmetafieldinteger' was removed (shopify admin graphql api 2026-10 → 2027-01)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-10 → 2027-01</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'CollectionSourceInclusionConditionMetafieldInteger' was removed (Shopify Admin GraphQL API 2026-10 → 2027-01)</a></p>
+  
+  <a class="permalink" href="#c-30197116caa78066" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-fc9bb20c21f5ba68" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'collectionsourceinclusionconditionmetafieldintegerinput' was removed (shopify admin graphql api 2026-10 → 2027-01)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-10 → 2027-01</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'CollectionSourceInclusionConditionMetafieldIntegerInput' was removed (Shopify Admin GraphQL API 2026-10 → 2027-01)</a></p>
+  
+  <a class="permalink" href="#c-fc9bb20c21f5ba68" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-33b0649311b4fe7b" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'collectionsourceinclusionconditionmetafieldintegerrelation' was removed (shopify admin graphql api 2026-10 → 2027-01)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-10 → 2027-01</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'CollectionSourceInclusionConditionMetafieldIntegerRelation' was removed (Shopify Admin GraphQL API 2026-10 → 2027-01)</a></p>
+  
+  <a class="permalink" href="#c-33b0649311b4fe7b" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-5697905479d47f99" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'collectionsourceinclusionconditionupdatemetafieldintegerinput' was removed (shopify admin graphql api 2026-10 → 2027-01)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-10 → 2027-01</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'CollectionSourceInclusionConditionUpdateMetafieldIntegerInput' was removed (Shopify Admin GraphQL API 2026-10 → 2027-01)</a></p>
+  
+  <a class="permalink" href="#c-5697905479d47f99" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-ab3e844e9baecbf1" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'discountautomaticconnection' was removed (shopify admin graphql api 2026-10 → 2027-01)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-10 → 2027-01</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'DiscountAutomaticConnection' was removed (Shopify Admin GraphQL API 2026-10 → 2027-01)</a></p>
+  
+  <a class="permalink" href="#c-ab3e844e9baecbf1" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-f7defc0ea7b48dbb" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'discountautomaticedge' was removed (shopify admin graphql api 2026-10 → 2027-01)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-10 → 2027-01</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'DiscountAutomaticEdge' was removed (Shopify Admin GraphQL API 2026-10 → 2027-01)</a></p>
+  
+  <a class="permalink" href="#c-f7defc0ea7b48dbb" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-4dcb7ace333293f9" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'marketcurrencysettingsupdatepayload' was removed (shopify admin graphql api 2026-10 → 2027-01)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-10 → 2027-01</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'MarketCurrencySettingsUpdatePayload' was removed (Shopify Admin GraphQL API 2026-10 → 2027-01)</a></p>
+  
+  <a class="permalink" href="#c-4dcb7ace333293f9" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-b8383bd312f58d79" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'marketcurrencysettingsusererror' was removed (shopify admin graphql api 2026-10 → 2027-01)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-10 → 2027-01</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'MarketCurrencySettingsUserError' was removed (Shopify Admin GraphQL API 2026-10 → 2027-01)</a></p>
+  
+  <a class="permalink" href="#c-b8383bd312f58d79" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-26ed31bedae683bd" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'marketcurrencysettingsusererrorcode' was removed (shopify admin graphql api 2026-10 → 2027-01)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-10 → 2027-01</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'MarketCurrencySettingsUserErrorCode' was removed (Shopify Admin GraphQL API 2026-10 → 2027-01)</a></p>
+  
+  <a class="permalink" href="#c-26ed31bedae683bd" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-1d15adb0466e8fe3" data-vendor="github" data-severity="warning" data-text="github checkannotation.databaseid: `databaseid` will be removed. use `fulldatabaseid` instead. (scheduled for 2027-01-01)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">GitHub</span><span class="src">GraphQL schema</span></div>
+  <p class="title"><a href="https://docs.github.com/en/graphql/overview/breaking-changes" rel="noopener">CheckAnnotation.databaseId: <code>databaseId</code> will be removed. Use <code>fullDatabaseId</code> instead. (scheduled for 2027-01-01)</a></p>
+  <p class="summary"><code>databaseId</code> will be removed because it does not support 64-bit signed integer identifiers.</p>
+  <a class="permalink" href="#c-1d15adb0466e8fe3" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-e44d30f3799b8950" data-vendor="github" data-severity="warning" data-text="github issuefieldvisibility.org_only: `org_only` will be removed. use `restricted` instead. (scheduled for 2027-04-01)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">GitHub</span><span class="src">GraphQL schema</span></div>
+  <p class="title"><a href="https://docs.github.com/en/graphql/overview/breaking-changes" rel="noopener">IssueFieldVisibility.ORG_ONLY: <code>ORG_ONLY</code> will be removed. Use <code>RESTRICTED</code> instead. (scheduled for 2027-04-01)</a></p>
+  <p class="summary"><code>ORG_ONLY</code> will be removed.</p>
+  <a class="permalink" href="#c-e44d30f3799b8950" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-f9723b678ab9d91e" data-vendor="github" data-severity="warning" data-text="github repositorypermission.triage_plus: `triage_plus` will be removed. use moderate instead. (scheduled for 2027-04-01)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">GitHub</span><span class="src">GraphQL schema</span></div>
+  <p class="title"><a href="https://docs.github.com/en/graphql/overview/breaking-changes" rel="noopener">RepositoryPermission.TRIAGE_PLUS: <code>TRIAGE_PLUS</code> will be removed. Use MODERATE instead. (scheduled for 2027-04-01)</a></p>
+  <p class="summary">TRIAGE_PLUS has been renamed to MODERATE.</p>
+  <a class="permalink" href="#c-f9723b678ab9d91e" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-25a1675090e0ea9b" data-vendor="shopify" data-severity="warning" data-text="shopify union 'metafieldreference' gained 2 members: blog, externalvideo (code that switches over them may not handle them) (shopify admin graphql api 2026-10 → 2027-01)  blog externalvideo">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-10 → 2027-01</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Union 'MetafieldReference' gained 2 members: Blog, ExternalVideo (code that switches over them may not handle them) (Shopify Admin GraphQL API 2026-10 → 2027-01)</a></p>
+  
+  <a class="permalink" href="#c-25a1675090e0ea9b" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-5fe7406a89c7debe" data-vendor="shopify" data-severity="warning" data-text="shopify union 'metafieldreference' gained 2 members: blog, externalvideo (code that switches over them may not handle them) (shopify storefront api 2026-10 → 2027-01)  blog externalvideo">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-10 → 2027-01</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Union 'MetafieldReference' gained 2 members: Blog, ExternalVideo (code that switches over them may not handle them) (Shopify Storefront API 2026-10 → 2027-01)</a></p>
+  
+  <a class="permalink" href="#c-5fe7406a89c7debe" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-c352412044f0dcc9" data-vendor="shopify" data-severity="warning" data-text="shopify 'orderstagedchangeaddmanualdiscount' was added to union 'orderstagedchange' (code that switches over its members may not handle it) (shopify admin graphql api 2026-10 → 2027-01)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-10 → 2027-01</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">'OrderStagedChangeAddManualDiscount' was added to union 'OrderStagedChange' (code that switches over its members may not handle it) (Shopify Admin GraphQL API 2026-10 → 2027-01)</a></p>
+  
+  <a class="permalink" href="#c-c352412044f0dcc9" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-e411a4fc578ba793" data-vendor="shopify" data-severity="warning" data-text="shopify enum 'billingattemptusererrorcode' gained 3 values: billing_cycle_group_already_attempted, billing_cycle_group_contended, billing_cycle_group_cycle_skipped (code that switches over them may not handle them) (shopify admin graphql api 2026-10 → 2027-01)  billing_cycle_group_already_attempted billing_cycle_group_contended billing_cycle_group_cycle_skipped">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-10 → 2027-01</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum 'BillingAttemptUserErrorCode' gained 3 values: BILLING_CYCLE_GROUP_ALREADY_ATTEMPTED, BILLING_CYCLE_GROUP_CONTENDED, BILLING_CYCLE_GROUP_CYCLE_SKIPPED (code that switches over them may not handle them) (Shopify Admin GraphQL API 2026-10 → 2027-01)</a></p>
+  
+  <a class="permalink" href="#c-e411a4fc578ba793" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-026e4cda9baeaafe" data-vendor="shopify" data-severity="warning" data-text="shopify enum value 'customerpaymentmethodrevocationreason.retry_declined' was added (exhaustive switches may not handle it) (shopify admin graphql api 2026-10 → 2027-01)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-10 → 2027-01</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum value 'CustomerPaymentMethodRevocationReason.RETRY_DECLINED' was added (exhaustive switches may not handle it) (Shopify Admin GraphQL API 2026-10 → 2027-01)</a></p>
+  
+  <a class="permalink" href="#c-026e4cda9baeaafe" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-981ae7ddc672ec35" data-vendor="shopify" data-severity="warning" data-text="shopify enum 'disputeevidenceupdateusererrorcode' gained 4 values: invalid_png_format, portfolio_type, too_many_pages, unsupported_type (code that switches over them may not handle them) (shopify admin graphql api 2026-10 → 2027-01)  invalid_png_format portfolio_type too_many_pages unsupported_type">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-10 → 2027-01</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum 'DisputeEvidenceUpdateUserErrorCode' gained 4 values: INVALID_PNG_FORMAT, PORTFOLIO_TYPE, TOO_MANY_PAGES, UNSUPPORTED_TYPE (code that switches over them may not handle them) (Shopify Admin GraphQL API 2026-10 → 2027-01)</a></p>
+  
+  <a class="permalink" href="#c-981ae7ddc672ec35" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-5e9f91e005d241a7" data-vendor="shopify" data-severity="warning" data-text="shopify enum 'eventsubjecttype' gained 2 values: batch, batch_step (code that switches over them may not handle them) (shopify admin graphql api 2026-10 → 2027-01)  batch batch_step">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-10 → 2027-01</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum 'EventSubjectType' gained 2 values: BATCH, BATCH_STEP (code that switches over them may not handle them) (Shopify Admin GraphQL API 2026-10 → 2027-01)</a></p>
+  
+  <a class="permalink" href="#c-5e9f91e005d241a7" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-0e33d385dade4c3b" data-vendor="shopify" data-severity="warning" data-text="shopify enum value 'filecontenttype.directory' was added (exhaustive switches may not handle it) (shopify admin graphql api 2026-10 → 2027-01)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-10 → 2027-01</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum value 'FileContentType.DIRECTORY' was added (exhaustive switches may not handle it) (Shopify Admin GraphQL API 2026-10 → 2027-01)</a></p>
+  
+  <a class="permalink" href="#c-0e33d385dade4c3b" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-901a9f7bb50589f4" data-vendor="shopify" data-severity="warning" data-text="shopify enum 'fileserrorcode' gained 9 values: batch_directory_mutation_not_allowed, blank, directory_item_limit_exceeded, directory_nested_item_limit_exceeded, directory_not_empty, directory_shop_limit_exceeded, invalid_directory_move, reserved_directory_name, user_file_outside_user_directory (code that switches over them may not handle them) (shopify admin graphql api 2026-10 → 2027-01)  batch_directory_mutation_not_allowed blank directory_item_limit_exceeded directory_nested_item_limit_exceeded directory_not_empty directory_shop_limit_exceeded invalid_directory_move reserved_directory_name user_file_outside_user_directory">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-10 → 2027-01</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum 'FilesErrorCode' gained 9 values: BATCH_DIRECTORY_MUTATION_NOT_ALLOWED, BLANK, DIRECTORY_ITEM_LIMIT_EXCEEDED, DIRECTORY_NESTED_ITEM_LIMIT_EXCEEDED, DIRECTORY_NOT_EMPTY, DIRECTORY_SHOP_LIMIT_EXCEEDED, INVALID_DIRECTORY_MOVE, RESERVED_DIRECTORY_NAME, USER_FILE_OUTSIDE_USER_DIRECTORY (code that switches over them may not handle them) (Shopify Admin GraphQL API 2026-10 → 2027-01)</a></p>
+  
+  <a class="permalink" href="#c-901a9f7bb50589f4" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-2e1d6ca23a77912a" data-vendor="shopify" data-severity="warning" data-text="shopify enum value 'giftcardproductsetusererrorcode.file_locked' was added (exhaustive switches may not handle it) (shopify admin graphql api 2026-10 → 2027-01)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-10 → 2027-01</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum value 'GiftCardProductSetUserErrorCode.FILE_LOCKED' was added (exhaustive switches may not handle it) (Shopify Admin GraphQL API 2026-10 → 2027-01)</a></p>
+  
+  <a class="permalink" href="#c-2e1d6ca23a77912a" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-ababae6af804902f" data-vendor="shopify" data-severity="warning" data-text="shopify enum 'marketusererrorcode' gained 14 values: carrier_service_not_found, collection_not_found, duplicate_option_definition, duplicate_service_name, maximum_option_definitions_exceeded, maximum_rates_exceeded, maximum_rate_groups_exceeded, option_definition_not_found, origin_location_not_found, rates_required, rate_groups_required, rate_group_not_found, … (code that switches over them may not handle them) (shopify admin graphql api 2026-10 → 2027-01)  carrier_service_not_found collection_not_found duplicate_option_definition duplicate_service_name maximum_option_definitions_exceeded maximum_rates_exceeded maximum_rate_groups_exceeded option_definition_not_found origin_location_not_found rates_required rate_groups_required rate_group_not_found rate_not_found rate_providers_required">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-10 → 2027-01</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum 'MarketUserErrorCode' gained 14 values: CARRIER_SERVICE_NOT_FOUND, COLLECTION_NOT_FOUND, DUPLICATE_OPTION_DEFINITION, DUPLICATE_SERVICE_NAME, MAXIMUM_OPTION_DEFINITIONS_EXCEEDED, MAXIMUM_RATES_EXCEEDED, MAXIMUM_RATE_GROUPS_EXCEEDED, OPTION_DEFINITION_NOT_FOUND, ORIGIN_LOCATION_NOT_FOUND, RATES_REQUIRED, RATE_GROUPS_REQUIRED, RATE_GROUP_NOT_FOUND, … (code that switches over them may not handle them) (Shopify Admin GraphQL API 2026-10 → 2027-01)</a></p>
+  <details class="ops"><summary>14 values</summary><ul><li><code>CARRIER_SERVICE_NOT_FOUND</code></li><li><code>COLLECTION_NOT_FOUND</code></li><li><code>DUPLICATE_OPTION_DEFINITION</code></li><li><code>DUPLICATE_SERVICE_NAME</code></li><li><code>MAXIMUM_OPTION_DEFINITIONS_EXCEEDED</code></li><li><code>MAXIMUM_RATES_EXCEEDED</code></li><li><code>MAXIMUM_RATE_GROUPS_EXCEEDED</code></li><li><code>OPTION_DEFINITION_NOT_FOUND</code></li><li><code>ORIGIN_LOCATION_NOT_FOUND</code></li><li><code>RATES_REQUIRED</code></li><li><code>RATE_GROUPS_REQUIRED</code></li><li><code>RATE_GROUP_NOT_FOUND</code></li><li><code>RATE_NOT_FOUND</code></li><li><code>RATE_PROVIDERS_REQUIRED</code></li></ul></details>
+  <a class="permalink" href="#c-ababae6af804902f" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-7f43d45859578381" data-vendor="shopify" data-severity="warning" data-text="shopify enum 'mediausererrorcode' gained 2 values: file_locked, unsupported_file_reference (code that switches over them may not handle them) (shopify admin graphql api 2026-10 → 2027-01)  file_locked unsupported_file_reference">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-10 → 2027-01</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum 'MediaUserErrorCode' gained 2 values: FILE_LOCKED, UNSUPPORTED_FILE_REFERENCE (code that switches over them may not handle them) (Shopify Admin GraphQL API 2026-10 → 2027-01)</a></p>
+  
+  <a class="permalink" href="#c-7f43d45859578381" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-b9dcb9c7175c5067" data-vendor="shopify" data-severity="warning" data-text="shopify enum value 'metaobjectcapabilitytype.analytics_queryable' was added (exhaustive switches may not handle it) (shopify admin graphql api 2026-10 → 2027-01)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-10 → 2027-01</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum value 'MetaobjectCapabilityType.ANALYTICS_QUERYABLE' was added (exhaustive switches may not handle it) (Shopify Admin GraphQL API 2026-10 → 2027-01)</a></p>
+  
+  <a class="permalink" href="#c-b9dcb9c7175c5067" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-397168ff66759a38" data-vendor="shopify" data-severity="warning" data-text="shopify enum value 'metaobjectusererrorcode.capability_not_eligible' was added (exhaustive switches may not handle it) (shopify admin graphql api 2026-10 → 2027-01)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-10 → 2027-01</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum value 'MetaobjectUserErrorCode.CAPABILITY_NOT_ELIGIBLE' was added (exhaustive switches may not handle it) (Shopify Admin GraphQL API 2026-10 → 2027-01)</a></p>
+  
+  <a class="permalink" href="#c-397168ff66759a38" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-9537a7a700564568" data-vendor="shopify" data-severity="warning" data-text="shopify enum value 'ordercreateusererrorcode.variant_identifier_not_found' was added (exhaustive switches may not handle it) (shopify admin graphql api 2026-10 → 2027-01)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-10 → 2027-01</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum value 'OrderCreateUserErrorCode.VARIANT_IDENTIFIER_NOT_FOUND' was added (exhaustive switches may not handle it) (Shopify Admin GraphQL API 2026-10 → 2027-01)</a></p>
+  
+  <a class="permalink" href="#c-9537a7a700564568" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-b590df3b654a3d8c" data-vendor="shopify" data-severity="warning" data-text="shopify enum value 'productsetusererrorcode.file_locked' was added (exhaustive switches may not handle it) (shopify admin graphql api 2026-10 → 2027-01)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-10 → 2027-01</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum value 'ProductSetUserErrorCode.FILE_LOCKED' was added (exhaustive switches may not handle it) (Shopify Admin GraphQL API 2026-10 → 2027-01)</a></p>
+  
+  <a class="permalink" href="#c-b590df3b654a3d8c" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-47674dbffd4f3f18" data-vendor="shopify" data-severity="warning" data-text="shopify enum value 'storecreditaccountcreditusererrorcode.note_too_long' was added (exhaustive switches may not handle it) (shopify admin graphql api 2026-10 → 2027-01)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-10 → 2027-01</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum value 'StoreCreditAccountCreditUserErrorCode.NOTE_TOO_LONG' was added (exhaustive switches may not handle it) (Shopify Admin GraphQL API 2026-10 → 2027-01)</a></p>
+  
+  <a class="permalink" href="#c-47674dbffd4f3f18" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-fcae5bd97bd6e8e7" data-vendor="shopify" data-severity="warning" data-text="shopify enum value 'storecreditaccountdebitusererrorcode.note_too_long' was added (exhaustive switches may not handle it) (shopify admin graphql api 2026-10 → 2027-01)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-10 → 2027-01</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum value 'StoreCreditAccountDebitUserErrorCode.NOTE_TOO_LONG' was added (exhaustive switches may not handle it) (Shopify Admin GraphQL API 2026-10 → 2027-01)</a></p>
+  
+  <a class="permalink" href="#c-fcae5bd97bd6e8e7" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-acda829294d1c996" data-vendor="shopify" data-severity="warning" data-text="shopify enum 'translatableresourcetype' gained 4 values: checkout_and_accounts, pos_custom_rules, pos_custom_rule_set, video (code that switches over them may not handle them) (shopify admin graphql api 2026-10 → 2027-01)  checkout_and_accounts pos_custom_rules pos_custom_rule_set video">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-10 → 2027-01</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum 'TranslatableResourceType' gained 4 values: CHECKOUT_AND_ACCOUNTS, POS_CUSTOM_RULES, POS_CUSTOM_RULE_SET, VIDEO (code that switches over them may not handle them) (Shopify Admin GraphQL API 2026-10 → 2027-01)</a></p>
+  
+  <a class="permalink" href="#c-acda829294d1c996" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-a20aad698721411b" data-vendor="shopify" data-severity="warning" data-text="shopify enum value 'translationerrorcode.internal_error' was added (exhaustive switches may not handle it) (shopify admin graphql api 2026-10 → 2027-01)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-10 → 2027-01</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum value 'TranslationErrorCode.INTERNAL_ERROR' was added (exhaustive switches may not handle it) (Shopify Admin GraphQL API 2026-10 → 2027-01)</a></p>
+  
+  <a class="permalink" href="#c-a20aad698721411b" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-88014584b7c40fda" data-vendor="shopify" data-severity="warning" data-text="shopify enum 'usererrorsshoppaypaymentrequestsessionusererrorscode' gained 5 values: business_entity_archived, business_entity_not_chargeable, business_entity_not_found, multi_entity_not_supported, payment_request_session_already_submitted (code that switches over them may not handle them) (shopify storefront api 2026-10 → 2027-01)  business_entity_archived business_entity_not_chargeable business_entity_not_found multi_entity_not_supported payment_request_session_already_submitted">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-10 → 2027-01</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum 'UserErrorsShopPayPaymentRequestSessionUserErrorsCode' gained 5 values: BUSINESS_ENTITY_ARCHIVED, BUSINESS_ENTITY_NOT_CHARGEABLE, BUSINESS_ENTITY_NOT_FOUND, MULTI_ENTITY_NOT_SUPPORTED, PAYMENT_REQUEST_SESSION_ALREADY_SUBMITTED (code that switches over them may not handle them) (Shopify Storefront API 2026-10 → 2027-01)</a></p>
+  
+  <a class="permalink" href="#c-88014584b7c40fda" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-aac7790a89ff222c" data-vendor="shopify" data-severity="warning" data-text="shopify enum 'webhooksubscriptiontopic' gained 17 values: batch_action_completed, batch_action_created, batch_closed, batch_created, batch_deleted, batch_item_added, batch_item_moved, batch_item_removed, batch_item_transferred, batch_item_unverified, batch_item_verified, batch_renamed, … (code that switches over them may not handle them) (shopify admin graphql api 2026-10 → 2027-01)  batch_action_completed batch_action_created batch_closed batch_created batch_deleted batch_item_added batch_item_moved batch_item_removed batch_item_transferred batch_item_unverified batch_item_verified batch_renamed batch_reopened batch_step_assigned batch_step_unassigned batch_workflow_created batch_workflow_version_published">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-10 → 2027-01</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum 'WebhookSubscriptionTopic' gained 17 values: BATCH_ACTION_COMPLETED, BATCH_ACTION_CREATED, BATCH_CLOSED, BATCH_CREATED, BATCH_DELETED, BATCH_ITEM_ADDED, BATCH_ITEM_MOVED, BATCH_ITEM_REMOVED, BATCH_ITEM_TRANSFERRED, BATCH_ITEM_UNVERIFIED, BATCH_ITEM_VERIFIED, BATCH_RENAMED, … (code that switches over them may not handle them) (Shopify Admin GraphQL API 2026-10 → 2027-01)</a></p>
+  <details class="ops"><summary>17 values</summary><ul><li><code>BATCH_ACTION_COMPLETED</code></li><li><code>BATCH_ACTION_CREATED</code></li><li><code>BATCH_CLOSED</code></li><li><code>BATCH_CREATED</code></li><li><code>BATCH_DELETED</code></li><li><code>BATCH_ITEM_ADDED</code></li><li><code>BATCH_ITEM_MOVED</code></li><li><code>BATCH_ITEM_REMOVED</code></li><li><code>BATCH_ITEM_TRANSFERRED</code></li><li><code>BATCH_ITEM_UNVERIFIED</code></li><li><code>BATCH_ITEM_VERIFIED</code></li><li><code>BATCH_RENAMED</code></li><li><code>BATCH_REOPENED</code></li><li><code>BATCH_STEP_ASSIGNED</code></li><li><code>BATCH_STEP_UNASSIGNED</code></li><li><code>BATCH_WORKFLOW_CREATED</code></li><li><code>BATCH_WORKFLOW_VERSION_PUBLISHED</code></li></ul></details>
+  <a class="permalink" href="#c-aac7790a89ff222c" aria-label="Link to this change">#</a>
+</li></ol></section>
+<section class="day" aria-labelledby="d-2026-12-05"><h3 id="d-2026-12-05"><time datetime="2026-12-05">Sat, Dec 5, 2026</time> <span class="n">3 changes</span></h3><ol class="changes"><li class="change" id="c-f40fa3fa32030d3d" data-vendor="github" data-severity="warning" data-text="github new values for `copilot_code_review_sources[].kind` in the response 200: custom_agent (exhaustive switches may break) get /repos/{owner}/{repo}/pulls/comments/{comment_id} patch /repos/{owner}/{repo}/pulls/comments/{comment_id} ">
   <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">GitHub</span><span class="src">OpenAPI diff</span></div>
   <p class="title"><a href="https://docs.github.com/en/rest/about-the-rest-api/breaking-changes" rel="noopener">New values for <code>copilot_code_review_sources[].kind</code> in the response 200: CUSTOM_AGENT (exhaustive switches may break)</a></p>
   <details class="ops"><summary>2 operations</summary><ul><li><code>GET /repos/{owner}/{repo}/pulls/comments/{comment_id}</code></li><li><code>PATCH /repos/{owner}/{repo}/pulls/comments/{comment_id}</code></li></ul></details>
   <a class="permalink" href="#c-f40fa3fa32030d3d" aria-label="Link to this change">#</a>
 </li>
-<li class="change" id="c-34d2a92d7ab0b4cd" data-vendor="github" data-severity="warning" data-text="github new values for `[].copilot_code_review_sources[].kind` in the response 200: custom_agent (exhaustive switches may break) get /repos/{owner}/{repo}/pulls/comments get /repos/{owner}/{repo}/pulls/{pull_number}/comments get /repos/{owner}/{repo}/pulls/{pull_number}/reviews/{review_id}/comments">
+<li class="change" id="c-34d2a92d7ab0b4cd" data-vendor="github" data-severity="warning" data-text="github new values for `[].copilot_code_review_sources[].kind` in the response 200: custom_agent (exhaustive switches may break) get /repos/{owner}/{repo}/pulls/comments get /repos/{owner}/{repo}/pulls/{pull_number}/comments get /repos/{owner}/{repo}/pulls/{pull_number}/reviews/{review_id}/comments ">
   <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">GitHub</span><span class="src">OpenAPI diff</span></div>
   <p class="title"><a href="https://docs.github.com/en/rest/about-the-rest-api/breaking-changes" rel="noopener">New values for <code>[].copilot_code_review_sources[].kind</code> in the response 200: CUSTOM_AGENT (exhaustive switches may break)</a></p>
   <details class="ops"><summary>3 operations</summary><ul><li><code>GET /repos/{owner}/{repo}/pulls/comments</code></li><li><code>GET /repos/{owner}/{repo}/pulls/{pull_number}/comments</code></li><li><code>GET /repos/{owner}/{repo}/pulls/{pull_number}/reviews/{review_id}/comments</code></li></ul></details>
   <a class="permalink" href="#c-34d2a92d7ab0b4cd" aria-label="Link to this change">#</a>
 </li>
-<li class="change" id="c-885816fac0b77bb6" data-vendor="github" data-severity="warning" data-text="github new values for `copilot_code_review_sources[].kind` in the response 201: custom_agent (exhaustive switches may break) post /repos/{owner}/{repo}/pulls/{pull_number}/comments/{comment_id}/replies post /repos/{owner}/{repo}/pulls/{pull_number}/comments">
+<li class="change" id="c-885816fac0b77bb6" data-vendor="github" data-severity="warning" data-text="github new values for `copilot_code_review_sources[].kind` in the response 201: custom_agent (exhaustive switches may break) post /repos/{owner}/{repo}/pulls/{pull_number}/comments/{comment_id}/replies post /repos/{owner}/{repo}/pulls/{pull_number}/comments ">
   <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">GitHub</span><span class="src">OpenAPI diff</span></div>
   <p class="title"><a href="https://docs.github.com/en/rest/about-the-rest-api/breaking-changes" rel="noopener">New values for <code>copilot_code_review_sources[].kind</code> in the response 201: CUSTOM_AGENT (exhaustive switches may break)</a></p>
   <details class="ops"><summary>2 operations</summary><ul><li><code>POST /repos/{owner}/{repo}/pulls/{pull_number}/comments/{comment_id}/replies</code></li><li><code>POST /repos/{owner}/{repo}/pulls/{pull_number}/comments</code></li></ul></details>
   <a class="permalink" href="#c-885816fac0b77bb6" aria-label="Link to this change">#</a>
 </li></ol></section>
-<section class="day" aria-labelledby="d-2026-11-30"><h3 id="d-2026-11-30"><time datetime="2026-11-30">Mon, Nov 30, 2026</time> <span class="n">2 changes</span></h3><ol class="changes"><li class="change" id="c-f1cc6ed7636a2497" data-vendor="github" data-severity="warning" data-text="github claude opus 4.8 (fast) deprecated on november 30, 2026 ">
+<section class="day" aria-labelledby="d-2026-11-30"><h3 id="d-2026-11-30"><time datetime="2026-11-30">Mon, Nov 30, 2026</time> <span class="n">2 changes</span></h3><ol class="changes"><li class="change" id="c-f1cc6ed7636a2497" data-vendor="github" data-severity="warning" data-text="github claude opus 4.8 (fast) deprecated on november 30, 2026  ">
   <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">GitHub</span><span class="src">Changelog</span></div>
   <p class="title"><a href="https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/" rel="noopener">Claude Opus 4.8 (fast) deprecated on November 30, 2026</a></p>
   <p class="summary">As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).
@@ -149,7 +400,7 @@ footer p { margin: 6px 0; }
 The post Claude Opus 4.8 (fast) deprecated on November 30, 2026 appeared first on The GitHub Blog.</p>
   <a class="permalink" href="#c-f1cc6ed7636a2497" aria-label="Link to this change">#</a>
 </li>
-<li class="change" id="c-564aec3ebf154297" data-vendor="github" data-severity="warning" data-text="github deprecating redirect uri fragments for oauth and github apps ">
+<li class="change" id="c-564aec3ebf154297" data-vendor="github" data-severity="warning" data-text="github deprecating redirect uri fragments for oauth and github apps  ">
   <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">GitHub</span><span class="src">Changelog</span></div>
   <p class="title"><a href="https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/" rel="noopener">Deprecating redirect URI fragments for OAuth and GitHub Apps</a></p>
   <p class="summary">Starting February 1, 2027, GitHub will reject OAuth authorization requests that use a redirect URI containing a URL fragment. If your app’s callback URL includes a fragment, remove it now to avoid di…
@@ -157,7 +408,7 @@ The post Claude Opus 4.8 (fast) deprecated on November 30, 2026 appeared first o
 The post Deprecating redirect URI fragments for OAuth and GitHub Apps appeared first on The GitHub Blog.</p>
   <a class="permalink" href="#c-564aec3ebf154297" aria-label="Link to this change">#</a>
 </li></ol></section>
-<section class="day" aria-labelledby="d-2026-11-18"><h3 id="d-2026-11-18"><time datetime="2026-11-18">Wed, Nov 18, 2026</time> <span class="n">2 changes</span></h3><ol class="changes"><li class="change" id="c-0c2f00d17393363f" data-vendor="twilio" data-severity="breaking" data-text="twilio twilio notify end of life moves to october 31, 2027 ">
+<section class="day" aria-labelledby="d-2026-11-18"><h3 id="d-2026-11-18"><time datetime="2026-11-18">Wed, Nov 18, 2026</time> <span class="n">2 changes</span></h3><ol class="changes"><li class="change" id="c-0c2f00d17393363f" data-vendor="twilio" data-severity="breaking" data-text="twilio twilio notify end of life moves to october 31, 2027  ">
   <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Twilio</span><span class="src">Changelog</span></div>
   <p class="title"><a href="https://www.twilio.com/en-us/changelog/twilio-notify-end-of-life-timing-update" rel="noopener">Twilio Notify end of life moves to October 31, 2027</a></p>
   <p class="summary">Twilio Notify’s end-of-life date has moved from January 31, 2027 to October 31, 2027.
@@ -169,7 +420,7 @@ For customers using SMS, we recommend moving to the Bulk Messaging API.
 For push notifications, the replacement is the new Push Notifications API, now in private beta</p>
   <a class="permalink" href="#c-0c2f00d17393363f" aria-label="Link to this change">#</a>
 </li>
-<li class="change" id="c-b284680d713d07fd" data-vendor="twilio" data-severity="warning" data-text="twilio whatsapp sender display name updates in console and api ">
+<li class="change" id="c-b284680d713d07fd" data-vendor="twilio" data-severity="warning" data-text="twilio whatsapp sender display name updates in console and api  ">
   <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Twilio</span><span class="src">Changelog</span></div>
   <p class="title"><a href="https://www.twilio.com/en-us/changelog/whatsapp-display-name-update" rel="noopener">WhatsApp Sender Display Name Updates in Console and API</a></p>
   <p class="summary">You can now update the display name of your WhatsApp sender in the Twilio Console, for the first time, and through the WhatsApp Senders API. You no longer need to contact Twilio Support.
@@ -177,7 +428,7 @@ For push notifications, the replacement is the new Push Notifications API, now i
 In the Console, go to the Business profile information tab for your WhatsApp sender and edit the name. Twilio submits it to Meta for review and registers it automatically once approved. Allow at least 30 minutes </p>
   <a class="permalink" href="#c-b284680d713d07fd" aria-label="Link to this change">#</a>
 </li></ol></section>
-<section class="day" aria-labelledby="d-2026-11-09"><h3 id="d-2026-11-09"><time datetime="2026-11-09">Mon, Nov 9, 2026</time> <span class="n">1 change</span></h3><ol class="changes"><li class="change" id="c-1370a4686a5b301f" data-vendor="twilio" data-severity="breaking" data-text="twilio segment profile sync deletions and null trait propagation is ga ">
+<section class="day" aria-labelledby="d-2026-11-09"><h3 id="d-2026-11-09"><time datetime="2026-11-09">Mon, Nov 9, 2026</time> <span class="n">1 change</span></h3><ol class="changes"><li class="change" id="c-1370a4686a5b301f" data-vendor="twilio" data-severity="breaking" data-text="twilio segment profile sync deletions and null trait propagation is ga  ">
   <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Twilio</span><span class="src">Changelog</span></div>
   <p class="title"><a href="https://www.twilio.com/en-us/changelog/segment-profile-sync-deletions-and-null-trait-propagation-is-ga" rel="noopener">Segment Profile Sync Deletions and Null Trait Propagation is GA</a></p>
   <p class="summary">### Key Features &amp; Updates
@@ -186,7 +437,7 @@ In the Console, go to the Business profile information tab for your WhatsApp sen
 Automated Profile Deletions (Hard Deletes): Profile Sync Deletions automatically propagates profile deletion requests from Segment to the connected warehouse. This ensures that when a profile is permanently deleted in Segment (such as for a GDPR &quot;Right to be Forgotten&quot; request), all associated data in your Profile Sync tables is permanently removed. This encompasses a</p>
   <a class="permalink" href="#c-1370a4686a5b301f" aria-label="Link to this change">#</a>
 </li></ol></section>
-<section class="day" aria-labelledby="d-2026-11-04"><h3 id="d-2026-11-04"><time datetime="2026-11-04">Wed, Nov 4, 2026</time> <span class="n">1 change</span></h3><ol class="changes"><li class="change" id="c-1bd21a1287b25db4" data-vendor="twilio" data-severity="warning" data-text="twilio verify events is now ga ">
+<section class="day" aria-labelledby="d-2026-11-04"><h3 id="d-2026-11-04"><time datetime="2026-11-04">Wed, Nov 4, 2026</time> <span class="n">1 change</span></h3><ol class="changes"><li class="change" id="c-1bd21a1287b25db4" data-vendor="twilio" data-severity="warning" data-text="twilio verify events is now ga  ">
   <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Twilio</span><span class="src">Changelog</span></div>
   <p class="title"><a href="https://www.twilio.com/en-us/changelog/verify-events-to-ga" rel="noopener">Verify Events is now GA</a></p>
   <p class="summary">Changes:
@@ -195,6 +446,730 @@ Automated Profile Deletions (Hard Deletes): Profile Sync Deletions automatically
 
 - Attempt DLR Event type was deprecated as part of this release on September 21, 2026. The same deprecation also covered stopping the DLR status updates in Verify Events. See the changelog announcement.</p>
   <a class="permalink" href="#c-1bd21a1287b25db4" aria-label="Link to this change">#</a>
+</li></ol></section>
+<section class="day" aria-labelledby="d-2026-10-01"><h3 id="d-2026-10-01"><time datetime="2026-10-01">Thu, Oct 1, 2026</time> <span class="n">51 changes</span></h3><ol class="changes"><li class="change" id="c-65136e45f1b1a88d" data-vendor="shopify" data-severity="breaking" data-text="shopify enum value 'inventoryadjustquantitiesusererrorcode.item_not_stocked_at_location' was removed (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum value 'InventoryAdjustQuantitiesUserErrorCode.ITEM_NOT_STOCKED_AT_LOCATION' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  
+  <a class="permalink" href="#c-65136e45f1b1a88d" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-b6a43cbba8f26a37" data-vendor="shopify" data-severity="breaking" data-text="shopify enum value 'inventorymovequantitiesusererrorcode.item_not_stocked_at_location' was removed (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum value 'InventoryMoveQuantitiesUserErrorCode.ITEM_NOT_STOCKED_AT_LOCATION' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  
+  <a class="permalink" href="#c-b6a43cbba8f26a37" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-b59a7374515cfaab" data-vendor="shopify" data-severity="breaking" data-text="shopify enum value 'inventorysetonhandquantitiesusererrorcode.item_not_stocked_at_location' was removed (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum value 'InventorySetOnHandQuantitiesUserErrorCode.ITEM_NOT_STOCKED_AT_LOCATION' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  
+  <a class="permalink" href="#c-b59a7374515cfaab" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-177c5288707fe2c6" data-vendor="shopify" data-severity="breaking" data-text="shopify enum value 'inventorysetquantitiesusererrorcode.item_not_stocked_at_location' was removed (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum value 'InventorySetQuantitiesUserErrorCode.ITEM_NOT_STOCKED_AT_LOCATION' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  
+  <a class="permalink" href="#c-177c5288707fe2c6" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-73a87eabc7b4d76f" data-vendor="shopify" data-severity="breaking" data-text="shopify field 'draftorderdiscountnotappliedwarning.pricerule' was removed (it was deprecated: use discountcode and discounttitle instead. this field will be removed in 2026-10.) (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Field 'DraftOrderDiscountNotAppliedWarning.priceRule' was removed (it was deprecated: Use discountCode and discountTitle instead. This field will be removed in 2026-10.) (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  <p class="summary">Use discountCode and discountTitle instead. This field will be removed in 2026-10.</p>
+  <a class="permalink" href="#c-73a87eabc7b4d76f" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-dc37680327844453" data-vendor="shopify" data-severity="breaking" data-text="shopify field 'shoppaypaymentrequestsession.paymentrequest' changed type from 'shoppaypaymentrequest!' to 'shoppaypaymentrequest' (shopify storefront api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Field 'ShopPayPaymentRequestSession.paymentRequest' changed type from 'ShopPayPaymentRequest!' to 'ShopPayPaymentRequest' (Shopify Storefront API 2026-07 → 2026-10)</a></p>
+  
+  <a class="permalink" href="#c-dc37680327844453" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-a73d1d570ef7665c" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'pricerule' was removed (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'PriceRule' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  
+  <a class="permalink" href="#c-a73d1d570ef7665c" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-3c56187e049c5b0b" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'priceruleallocationmethod' was removed (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'PriceRuleAllocationMethod' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  
+  <a class="permalink" href="#c-3c56187e049c5b0b" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-20d1b6b44523c2ea" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'pricerulecustomerselection' was removed (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'PriceRuleCustomerSelection' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  
+  <a class="permalink" href="#c-20d1b6b44523c2ea" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-3ba61b9887bfe596" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'pricerulediscountcode' was removed (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'PriceRuleDiscountCode' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  
+  <a class="permalink" href="#c-3ba61b9887bfe596" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-f33b7551219a76e9" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'pricerulediscountcodeconnection' was removed (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'PriceRuleDiscountCodeConnection' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  
+  <a class="permalink" href="#c-f33b7551219a76e9" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-d0a0334575d87840" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'pricerulediscountcodeedge' was removed (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'PriceRuleDiscountCodeEdge' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  
+  <a class="permalink" href="#c-d0a0334575d87840" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-0883faed8befde3c" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'priceruleentitlementtoprerequisitequantityratio' was removed (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'PriceRuleEntitlementToPrerequisiteQuantityRatio' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  
+  <a class="permalink" href="#c-0883faed8befde3c" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-e1ef57b0bc05dfd1" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'pricerulefeature' was removed (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'PriceRuleFeature' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  
+  <a class="permalink" href="#c-e1ef57b0bc05dfd1" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-8cbd89c1545ee0a5" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'pricerulefixedamountvalue' was removed (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'PriceRuleFixedAmountValue' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  
+  <a class="permalink" href="#c-8cbd89c1545ee0a5" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-2c2674ca5a3b5dd9" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'priceruleitementitlements' was removed (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'PriceRuleItemEntitlements' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  
+  <a class="permalink" href="#c-2c2674ca5a3b5dd9" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-51f211214fd68e32" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'pricerulelineitemprerequisites' was removed (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'PriceRuleLineItemPrerequisites' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  
+  <a class="permalink" href="#c-51f211214fd68e32" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-7995533f2a79b212" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'pricerulemoneyrange' was removed (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'PriceRuleMoneyRange' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  
+  <a class="permalink" href="#c-7995533f2a79b212" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-1922c3c4caa27bef" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'pricerulepercentvalue' was removed (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'PriceRulePercentValue' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  
+  <a class="permalink" href="#c-1922c3c4caa27bef" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-4cb3dde38dcf17c5" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'priceruleprerequisitetoentitlementquantityratio' was removed (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'PriceRulePrerequisiteToEntitlementQuantityRatio' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  
+  <a class="permalink" href="#c-4cb3dde38dcf17c5" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-21d1d3614d6ad2f6" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'pricerulequantityrange' was removed (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'PriceRuleQuantityRange' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  
+  <a class="permalink" href="#c-21d1d3614d6ad2f6" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-14a6c0d96158a1c2" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'priceruleshareableurl' was removed (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'PriceRuleShareableUrl' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  
+  <a class="permalink" href="#c-14a6c0d96158a1c2" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-459aa8666d11723b" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'priceruleshareableurltargettype' was removed (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'PriceRuleShareableUrlTargetType' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  
+  <a class="permalink" href="#c-459aa8666d11723b" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-20f4a4dadc1ef20e" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'priceruleshippinglineentitlements' was removed (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'PriceRuleShippingLineEntitlements' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  
+  <a class="permalink" href="#c-20f4a4dadc1ef20e" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-1403d92ccc334c46" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'pricerulestatus' was removed (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'PriceRuleStatus' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  
+  <a class="permalink" href="#c-1403d92ccc334c46" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-3b72e6ad3b76e806" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'priceruletarget' was removed (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'PriceRuleTarget' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  
+  <a class="permalink" href="#c-3b72e6ad3b76e806" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-63c5f85a15042a0c" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'priceruletrait' was removed (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'PriceRuleTrait' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  
+  <a class="permalink" href="#c-63c5f85a15042a0c" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-414f46555dc093cf" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'pricerulevalidityperiod' was removed (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'PriceRuleValidityPeriod' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  
+  <a class="permalink" href="#c-414f46555dc093cf" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-9da15dfd1cd12cb6" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'pricerulevalue' was removed (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'PriceRuleValue' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  
+  <a class="permalink" href="#c-9da15dfd1cd12cb6" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-484061be9a80a27e" data-vendor="shopify" data-severity="warning" data-text="shopify 'discountcontextunknown' was added to union 'discountcontext' (code that switches over its members may not handle it) (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">'DiscountContextUnknown' was added to union 'DiscountContext' (code that switches over its members may not handle it) (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  
+  <a class="permalink" href="#c-484061be9a80a27e" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-cd5beda53305df84" data-vendor="shopify" data-severity="warning" data-text="shopify argument 'mutation.shoppaypaymentrequestsessioncreate(paymentrequest:)' is deprecated: this argument is deprecated and will be removed in a future version. (shopify storefront api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Argument 'Mutation.shopPayPaymentRequestSessionCreate(paymentRequest:)' is deprecated: This argument is deprecated and will be removed in a future version. (Shopify Storefront API 2026-07 → 2026-10)</a></p>
+  <p class="summary">This argument is deprecated and will be removed in a future version.</p>
+  <a class="permalink" href="#c-cd5beda53305df84" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-1c7d699fb56a5947" data-vendor="shopify" data-severity="warning" data-text="shopify enum 'giftcardproductsetusererrorcode' gained 11 values: barcode_checksum_validation_failed, barcode_value_too_long, blank_barcode_value, duplicate_barcode_value, incompatible_barcode_fields, invalid_barcode_characters, invalid_barcode_length, invalid_barcode_prefix, invalid_barcode_separators, invalid_barcode_type, too_many_barcodes (code that switches over them may not handle them) (shopify admin graphql api 2026-07 → 2026-10)  barcode_checksum_validation_failed barcode_value_too_long blank_barcode_value duplicate_barcode_value incompatible_barcode_fields invalid_barcode_characters invalid_barcode_length invalid_barcode_prefix invalid_barcode_separators invalid_barcode_type too_many_barcodes">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum 'GiftCardProductSetUserErrorCode' gained 11 values: BARCODE_CHECKSUM_VALIDATION_FAILED, BARCODE_VALUE_TOO_LONG, BLANK_BARCODE_VALUE, DUPLICATE_BARCODE_VALUE, INCOMPATIBLE_BARCODE_FIELDS, INVALID_BARCODE_CHARACTERS, INVALID_BARCODE_LENGTH, INVALID_BARCODE_PREFIX, INVALID_BARCODE_SEPARATORS, INVALID_BARCODE_TYPE, TOO_MANY_BARCODES (code that switches over them may not handle them) (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  
+  <a class="permalink" href="#c-1c7d699fb56a5947" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-c22adfd03965afba" data-vendor="shopify" data-severity="warning" data-text="shopify enum value 'inventoryshipmentreceivelineitemreason.canceled' was added (exhaustive switches may not handle it) (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum value 'InventoryShipmentReceiveLineItemReason.CANCELED' was added (exhaustive switches may not handle it) (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  
+  <a class="permalink" href="#c-c22adfd03965afba" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-9c4b1ae81590e57c" data-vendor="shopify" data-severity="warning" data-text="shopify enum value 'inventoryshipmentreceiveusererrorcode.invalid_shipment_input' was added (exhaustive switches may not handle it) (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum value 'InventoryShipmentReceiveUserErrorCode.INVALID_SHIPMENT_INPUT' was added (exhaustive switches may not handle it) (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  
+  <a class="permalink" href="#c-9c4b1ae81590e57c" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-4ff671fb4cda7d26" data-vendor="shopify" data-severity="warning" data-text="shopify enum value 'orderdisplayfulfillmentstatus.fulfillment_not_required' was added (exhaustive switches may not handle it) (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum value 'OrderDisplayFulfillmentStatus.FULFILLMENT_NOT_REQUIRED' was added (exhaustive switches may not handle it) (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  
+  <a class="permalink" href="#c-4ff671fb4cda7d26" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-888dd693a85452e3" data-vendor="shopify" data-severity="warning" data-text="shopify enum value 'orderpaymentstatusresult.partial_success' was added (exhaustive switches may not handle it) (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum value 'OrderPaymentStatusResult.PARTIAL_SUCCESS' was added (exhaustive switches may not handle it) (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  
+  <a class="permalink" href="#c-888dd693a85452e3" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-2904e6770714ee16" data-vendor="shopify" data-severity="warning" data-text="shopify enum 'productsetusererrorcode' gained 11 values: barcode_checksum_validation_failed, barcode_value_too_long, blank_barcode_value, duplicate_barcode_value, incompatible_barcode_fields, invalid_barcode_characters, invalid_barcode_length, invalid_barcode_prefix, invalid_barcode_separators, invalid_barcode_type, too_many_barcodes (code that switches over them may not handle them) (shopify admin graphql api 2026-07 → 2026-10)  barcode_checksum_validation_failed barcode_value_too_long blank_barcode_value duplicate_barcode_value incompatible_barcode_fields invalid_barcode_characters invalid_barcode_length invalid_barcode_prefix invalid_barcode_separators invalid_barcode_type too_many_barcodes">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum 'ProductSetUserErrorCode' gained 11 values: BARCODE_CHECKSUM_VALIDATION_FAILED, BARCODE_VALUE_TOO_LONG, BLANK_BARCODE_VALUE, DUPLICATE_BARCODE_VALUE, INCOMPATIBLE_BARCODE_FIELDS, INVALID_BARCODE_CHARACTERS, INVALID_BARCODE_LENGTH, INVALID_BARCODE_PREFIX, INVALID_BARCODE_SEPARATORS, INVALID_BARCODE_TYPE, TOO_MANY_BARCODES (code that switches over them may not handle them) (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  
+  <a class="permalink" href="#c-2904e6770714ee16" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-70431c6a4db29a83" data-vendor="shopify" data-severity="warning" data-text="shopify enum 'productvariantsbulkcreateusererrorcode' gained 11 values: barcode_checksum_validation_failed, barcode_value_too_long, blank_barcode_value, duplicate_barcode_value, incompatible_barcode_fields, invalid_barcode_characters, invalid_barcode_length, invalid_barcode_prefix, invalid_barcode_separators, invalid_barcode_type, too_many_barcodes (code that switches over them may not handle them) (shopify admin graphql api 2026-07 → 2026-10)  barcode_checksum_validation_failed barcode_value_too_long blank_barcode_value duplicate_barcode_value incompatible_barcode_fields invalid_barcode_characters invalid_barcode_length invalid_barcode_prefix invalid_barcode_separators invalid_barcode_type too_many_barcodes">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum 'ProductVariantsBulkCreateUserErrorCode' gained 11 values: BARCODE_CHECKSUM_VALIDATION_FAILED, BARCODE_VALUE_TOO_LONG, BLANK_BARCODE_VALUE, DUPLICATE_BARCODE_VALUE, INCOMPATIBLE_BARCODE_FIELDS, INVALID_BARCODE_CHARACTERS, INVALID_BARCODE_LENGTH, INVALID_BARCODE_PREFIX, INVALID_BARCODE_SEPARATORS, INVALID_BARCODE_TYPE, TOO_MANY_BARCODES (code that switches over them may not handle them) (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  
+  <a class="permalink" href="#c-70431c6a4db29a83" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-73b8bcc2e4bd7d7a" data-vendor="shopify" data-severity="warning" data-text="shopify enum 'productvariantsbulkupdateusererrorcode' gained 11 values: barcode_checksum_validation_failed, barcode_value_too_long, blank_barcode_value, duplicate_barcode_value, incompatible_barcode_fields, invalid_barcode_characters, invalid_barcode_length, invalid_barcode_prefix, invalid_barcode_separators, invalid_barcode_type, too_many_barcodes (code that switches over them may not handle them) (shopify admin graphql api 2026-07 → 2026-10)  barcode_checksum_validation_failed barcode_value_too_long blank_barcode_value duplicate_barcode_value incompatible_barcode_fields invalid_barcode_characters invalid_barcode_length invalid_barcode_prefix invalid_barcode_separators invalid_barcode_type too_many_barcodes">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum 'ProductVariantsBulkUpdateUserErrorCode' gained 11 values: BARCODE_CHECKSUM_VALIDATION_FAILED, BARCODE_VALUE_TOO_LONG, BLANK_BARCODE_VALUE, DUPLICATE_BARCODE_VALUE, INCOMPATIBLE_BARCODE_FIELDS, INVALID_BARCODE_CHARACTERS, INVALID_BARCODE_LENGTH, INVALID_BARCODE_PREFIX, INVALID_BARCODE_SEPARATORS, INVALID_BARCODE_TYPE, TOO_MANY_BARCODES (code that switches over them may not handle them) (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  
+  <a class="permalink" href="#c-73b8bcc2e4bd7d7a" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-19b4fe1c02d64607" data-vendor="shopify" data-severity="warning" data-text="shopify enum value 'shopifypaymentstransactiontype.currency_conversion' was added (exhaustive switches may not handle it) (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum value 'ShopifyPaymentsTransactionType.CURRENCY_CONVERSION' was added (exhaustive switches may not handle it) (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  
+  <a class="permalink" href="#c-19b4fe1c02d64607" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-6d1ccc1b818a619b" data-vendor="shopify" data-severity="warning" data-text="shopify enum 'webhooksubscriptiontopic' gained 11 values: requested_order_edit_created, requested_order_edit_declined, requested_order_edit_resolved, rollouts_create, rollouts_delete, rollouts_resource_change_added, rollouts_resource_change_removed, rollouts_resource_change_updated, rollouts_update, subscription_contract_calculations_fail, subscription_contract_calculations_succeed (code that switches over them may not handle them) (shopify admin graphql api 2026-07 → 2026-10)  requested_order_edit_created requested_order_edit_declined requested_order_edit_resolved rollouts_create rollouts_delete rollouts_resource_change_added rollouts_resource_change_removed rollouts_resource_change_updated rollouts_update subscription_contract_calculations_fail subscription_contract_calculations_succeed">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum 'WebhookSubscriptionTopic' gained 11 values: REQUESTED_ORDER_EDIT_CREATED, REQUESTED_ORDER_EDIT_DECLINED, REQUESTED_ORDER_EDIT_RESOLVED, ROLLOUTS_CREATE, ROLLOUTS_DELETE, ROLLOUTS_RESOURCE_CHANGE_ADDED, ROLLOUTS_RESOURCE_CHANGE_REMOVED, ROLLOUTS_RESOURCE_CHANGE_UPDATED, ROLLOUTS_UPDATE, SUBSCRIPTION_CONTRACT_CALCULATIONS_FAIL, SUBSCRIPTION_CONTRACT_CALCULATIONS_SUCCEED (code that switches over them may not handle them) (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  
+  <a class="permalink" href="#c-6d1ccc1b818a619b" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-3f32c574a9003de6" data-vendor="shopify" data-severity="warning" data-text="shopify field 'collectionsourceinclusionconditionmetafieldinteger.relation' is deprecated: use `collectionsourceinclusionconditionmetafieldint.relation` instead. that type replaces this one entirely and supports integer metafield values beyond the range of graphql's 32-bit `int`. (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Field 'CollectionSourceInclusionConditionMetafieldInteger.relation' is deprecated: Use <code>CollectionSourceInclusionConditionMetafieldInt.relation</code> instead. That type replaces this one entirely and supports integer metafield values beyond the range of GraphQL's 32-bit <code>Int</code>. (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  <p class="summary">Use <code>CollectionSourceInclusionConditionMetafieldInt.relation</code> instead. That type replaces this one entirely and supports integer metafield values beyond the range of GraphQL's 32-bit <code>Int</code>.</p>
+  <a class="permalink" href="#c-3f32c574a9003de6" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-06c62632217b881a" data-vendor="shopify" data-severity="warning" data-text="shopify field 'collectionsourceinclusionconditionmetafieldinteger.value' is deprecated: use `collectionsourceinclusionconditionmetafieldint.value` instead. that type replaces this one entirely and supports integer metafield values beyond the range of graphql's 32-bit `int`. (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Field 'CollectionSourceInclusionConditionMetafieldInteger.value' is deprecated: Use <code>CollectionSourceInclusionConditionMetafieldInt.value</code> instead. That type replaces this one entirely and supports integer metafield values beyond the range of GraphQL's 32-bit <code>Int</code>. (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  <p class="summary">Use <code>CollectionSourceInclusionConditionMetafieldInt.value</code> instead. That type replaces this one entirely and supports integer metafield values beyond the range of GraphQL's 32-bit <code>Int</code>.</p>
+  <a class="permalink" href="#c-06c62632217b881a" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-22447d5986d6e0d7" data-vendor="shopify" data-severity="warning" data-text="shopify field 'productvariant.barcode' is deprecated: use `barcodes` instead. (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Field 'ProductVariant.barcode' is deprecated: Use <code>barcodes</code> instead. (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  <p class="summary">Use <code>barcodes</code> instead.</p>
+  <a class="permalink" href="#c-22447d5986d6e0d7" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-ef298cd22be4cfd3" data-vendor="shopify" data-severity="warning" data-text="shopify field 'shoppaypaymentrequestsession.paymentrequest' is deprecated: this field is deprecated and will be removed in a future version. (shopify storefront api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Field 'ShopPayPaymentRequestSession.paymentRequest' is deprecated: This field is deprecated and will be removed in a future version. (Shopify Storefront API 2026-07 → 2026-10)</a></p>
+  <p class="summary">This field is deprecated and will be removed in a future version.</p>
+  <a class="permalink" href="#c-ef298cd22be4cfd3" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-c39cf6f3625cfe5e" data-vendor="shopify" data-severity="warning" data-text="shopify input field 'collectionsourceinclusionconditioninput.metafieldinteger' is deprecated: use `metafieldint` instead. integer metafields support values beyond the range of graphql's 32-bit `int`. removed as of the 2027-01 release. (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Input field 'CollectionSourceInclusionConditionInput.metafieldInteger' is deprecated: Use <code>metafieldInt</code> instead. Integer metafields support values beyond the range of GraphQL's 32-bit <code>Int</code>. Removed as of the 2027-01 release. (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  <p class="summary">Use <code>metafieldInt</code> instead. Integer metafields support values beyond the range of GraphQL's 32-bit <code>Int</code>. Removed as of the 2027-01 release.</p>
+  <a class="permalink" href="#c-c39cf6f3625cfe5e" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-c2fe7fdabc0ec690" data-vendor="shopify" data-severity="warning" data-text="shopify input field 'collectionsourceinclusionconditionupdateinput.metafieldinteger' is deprecated: use `metafieldint` instead. integer metafields support values beyond the range of graphql's 32-bit `int`. removed as of the 2027-01 release. (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Input field 'CollectionSourceInclusionConditionUpdateInput.metafieldInteger' is deprecated: Use <code>metafieldInt</code> instead. Integer metafields support values beyond the range of GraphQL's 32-bit <code>Int</code>. Removed as of the 2027-01 release. (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  <p class="summary">Use <code>metafieldInt</code> instead. Integer metafields support values beyond the range of GraphQL's 32-bit <code>Int</code>. Removed as of the 2027-01 release.</p>
+  <a class="permalink" href="#c-c2fe7fdabc0ec690" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-50a1b2ba0a7aa02b" data-vendor="shopify" data-severity="warning" data-text="shopify input field 'customersetinput.addresses' is deprecated: use the dedicated address mutations (`customeraddresscreate`, `customeraddressupdate`, `customeraddressdelete`) instead. (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Input field 'CustomerSetInput.addresses' is deprecated: Use the dedicated address mutations (<code>customerAddressCreate</code>, <code>customerAddressUpdate</code>, <code>customerAddressDelete</code>) instead. (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  <p class="summary">Use the dedicated address mutations (<code>customerAddressCreate</code>, <code>customerAddressUpdate</code>, <code>customerAddressDelete</code>) instead.
+</p>
+  <a class="permalink" href="#c-50a1b2ba0a7aa02b" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-002a9342253d4bfd" data-vendor="shopify" data-severity="warning" data-text="shopify input field 'giftcardproductvariantsetinput.barcode' is deprecated: use `barcodes` instead. (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Input field 'GiftCardProductVariantSetInput.barcode' is deprecated: Use <code>barcodes</code> instead. (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  <p class="summary">Use <code>barcodes</code> instead.</p>
+  <a class="permalink" href="#c-002a9342253d4bfd" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-6a0f9ba91b8aefbf" data-vendor="shopify" data-severity="warning" data-text="shopify input field 'productvariantsetinput.barcode' is deprecated: use `barcodes` instead. (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Input field 'ProductVariantSetInput.barcode' is deprecated: Use <code>barcodes</code> instead. (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  <p class="summary">Use <code>barcodes</code> instead.</p>
+  <a class="permalink" href="#c-6a0f9ba91b8aefbf" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-286a5ef58e9afe88" data-vendor="shopify" data-severity="warning" data-text="shopify input field 'productvariantsbulkinput.barcode' is deprecated: use `barcodes` instead. (shopify admin graphql api 2026-07 → 2026-10)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-07 → 2026-10</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Input field 'ProductVariantsBulkInput.barcode' is deprecated: Use <code>barcodes</code> instead. (Shopify Admin GraphQL API 2026-07 → 2026-10)</a></p>
+  <p class="summary">Use <code>barcodes</code> instead.</p>
+  <a class="permalink" href="#c-286a5ef58e9afe88" aria-label="Link to this change">#</a>
+</li></ol></section>
+<section class="day" aria-labelledby="d-2026-07-01"><h3 id="d-2026-07-01"><time datetime="2026-07-01">Wed, Jul 1, 2026</time> <span class="n">39 changes</span></h3><ol class="changes"><li class="change" id="c-d728d918e63b8773" data-vendor="shopify" data-severity="breaking" data-text="shopify field 'mutation.inventorysetscheduledchanges' was removed (it was deprecated: scheduled changes will be phased out in 2026-07.) (shopify admin graphql api 2026-04 → 2026-07)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-04 → 2026-07</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Field 'Mutation.inventorySetScheduledChanges' was removed (it was deprecated: Scheduled changes will be phased out in 2026-07.) (Shopify Admin GraphQL API 2026-04 → 2026-07)</a></p>
+  <p class="summary">Scheduled changes will be phased out in 2026-07.</p>
+  <a class="permalink" href="#c-d728d918e63b8773" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-b58347db097fdc62" data-vendor="shopify" data-severity="breaking" data-text="shopify input field 'remoteauthorizenetcustomerpaymentprofileinput.customerpaymentprofileid' changed type from 'string' to 'string!' (shopify admin graphql api 2026-04 → 2026-07)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-04 → 2026-07</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Input field 'RemoteAuthorizeNetCustomerPaymentProfileInput.customerPaymentProfileId' changed type from 'String' to 'String!' (Shopify Admin GraphQL API 2026-04 → 2026-07)</a></p>
+  
+  <a class="permalink" href="#c-b58347db097fdc62" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-95746e2d6af925d8" data-vendor="shopify" data-severity="breaking" data-text="shopify input field 'remotebraintreepaymentmethodinput.paymentmethodtoken' changed type from 'string' to 'string!' (shopify admin graphql api 2026-04 → 2026-07)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-04 → 2026-07</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Input field 'RemoteBraintreePaymentMethodInput.paymentMethodToken' changed type from 'String' to 'String!' (Shopify Admin GraphQL API 2026-04 → 2026-07)</a></p>
+  
+  <a class="permalink" href="#c-95746e2d6af925d8" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-af74e118f9ce59d6" data-vendor="shopify" data-severity="breaking" data-text="shopify input field 'remotestripepaymentmethodinput.paymentmethodid' changed type from 'string' to 'string!' (shopify admin graphql api 2026-04 → 2026-07)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-04 → 2026-07</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Input field 'RemoteStripePaymentMethodInput.paymentMethodId' changed type from 'String' to 'String!' (Shopify Admin GraphQL API 2026-04 → 2026-07)</a></p>
+  
+  <a class="permalink" href="#c-af74e118f9ce59d6" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-0d391a91cea009da" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'inventoryscheduledchangeinput' was removed (shopify admin graphql api 2026-04 → 2026-07)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-04 → 2026-07</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'InventoryScheduledChangeInput' was removed (Shopify Admin GraphQL API 2026-04 → 2026-07)</a></p>
+  
+  <a class="permalink" href="#c-0d391a91cea009da" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-414ea4db325cfc99" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'inventoryscheduledchangeiteminput' was removed (shopify admin graphql api 2026-04 → 2026-07)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-04 → 2026-07</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'InventoryScheduledChangeItemInput' was removed (Shopify Admin GraphQL API 2026-04 → 2026-07)</a></p>
+  
+  <a class="permalink" href="#c-414ea4db325cfc99" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-571b61f93be1aa19" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'inventorysetscheduledchangesinput' was removed (shopify admin graphql api 2026-04 → 2026-07)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-04 → 2026-07</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'InventorySetScheduledChangesInput' was removed (Shopify Admin GraphQL API 2026-04 → 2026-07)</a></p>
+  
+  <a class="permalink" href="#c-571b61f93be1aa19" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-e352013b4f667dcb" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'inventorysetscheduledchangespayload' was removed (shopify admin graphql api 2026-04 → 2026-07)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-04 → 2026-07</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'InventorySetScheduledChangesPayload' was removed (Shopify Admin GraphQL API 2026-04 → 2026-07)</a></p>
+  
+  <a class="permalink" href="#c-e352013b4f667dcb" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-7bd7ad991c6e023c" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'inventorysetscheduledchangesusererror' was removed (shopify admin graphql api 2026-04 → 2026-07)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-04 → 2026-07</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'InventorySetScheduledChangesUserError' was removed (Shopify Admin GraphQL API 2026-04 → 2026-07)</a></p>
+  
+  <a class="permalink" href="#c-7bd7ad991c6e023c" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-6a174b2bfcee96ae" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'inventorysetscheduledchangesusererrorcode' was removed (shopify admin graphql api 2026-04 → 2026-07)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-04 → 2026-07</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'InventorySetScheduledChangesUserErrorCode' was removed (Shopify Admin GraphQL API 2026-04 → 2026-07)</a></p>
+  
+  <a class="permalink" href="#c-6a174b2bfcee96ae" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-2631d8c77edc7ace" data-vendor="shopify" data-severity="warning" data-text="shopify 'discountcustomerselectionunknown' was added to union 'discountcustomerselection' (code that switches over its members may not handle it) (shopify admin graphql api 2026-04 → 2026-07)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-04 → 2026-07</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">'DiscountCustomerSelectionUnknown' was added to union 'DiscountCustomerSelection' (code that switches over its members may not handle it) (Shopify Admin GraphQL API 2026-04 → 2026-07)</a></p>
+  
+  <a class="permalink" href="#c-2631d8c77edc7ace" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-626a8781bb946c83" data-vendor="shopify" data-severity="warning" data-text="shopify 'discountmarkets' was added to union 'discountcontext' (code that switches over its members may not handle it) (shopify admin graphql api 2026-04 → 2026-07)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-04 → 2026-07</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">'DiscountMarkets' was added to union 'DiscountContext' (code that switches over its members may not handle it) (Shopify Admin GraphQL API 2026-04 → 2026-07)</a></p>
+  
+  <a class="permalink" href="#c-626a8781bb946c83" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-4490a4a2b16801e4" data-vendor="shopify" data-severity="warning" data-text="shopify argument 'mutation.collectioncreate(input:)' is deprecated: use `collection` instead. (shopify admin graphql api 2026-04 → 2026-07)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-04 → 2026-07</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Argument 'Mutation.collectionCreate(input:)' is deprecated: Use <code>collection</code> instead. (Shopify Admin GraphQL API 2026-04 → 2026-07)</a></p>
+  <p class="summary">Use <code>collection</code> instead.</p>
+  <a class="permalink" href="#c-4490a4a2b16801e4" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-facba2eab74b67a2" data-vendor="shopify" data-severity="warning" data-text="shopify argument 'mutation.collectionupdate(input:)' is deprecated: this argument does not support new collection model features, such as multiple sources. use `collection` to ensure compatibility with all collections. (shopify admin graphql api 2026-04 → 2026-07)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-04 → 2026-07</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Argument 'Mutation.collectionUpdate(input:)' is deprecated: This argument does not support new collection model features, such as multiple sources. Use <code>collection</code> to ensure compatibility with all collections. (Shopify Admin GraphQL API 2026-04 → 2026-07)</a></p>
+  <p class="summary">This argument does not support new collection model features, such as multiple sources. Use <code>collection</code> to ensure compatibility with all collections.</p>
+  <a class="permalink" href="#c-facba2eab74b67a2" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-c2993e0e6ab6ef68" data-vendor="shopify" data-severity="warning" data-text="shopify enum value 'cartwarningcode.product_unavailable_in_buyer_location' was added (exhaustive switches may not handle it) (shopify storefront api 2026-04 → 2026-07)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-04 → 2026-07</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum value 'CartWarningCode.PRODUCT_UNAVAILABLE_IN_BUYER_LOCATION' was added (exhaustive switches may not handle it) (Shopify Storefront API 2026-04 → 2026-07)</a></p>
+  
+  <a class="permalink" href="#c-c2993e0e6ab6ef68" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-8ffdad6f106ddc56" data-vendor="shopify" data-severity="warning" data-text="shopify enum 'catalogusererrorcode' gained 3 values: b2b_catalog_limit_reached, catalog_not_compatible_with_condition_types, unpermitted_entitlements_direct_catalog_assignment (code that switches over them may not handle them) (shopify admin graphql api 2026-04 → 2026-07)  b2b_catalog_limit_reached catalog_not_compatible_with_condition_types unpermitted_entitlements_direct_catalog_assignment">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-04 → 2026-07</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum 'CatalogUserErrorCode' gained 3 values: B2B_CATALOG_LIMIT_REACHED, CATALOG_NOT_COMPATIBLE_WITH_CONDITION_TYPES, UNPERMITTED_ENTITLEMENTS_DIRECT_CATALOG_ASSIGNMENT (code that switches over them may not handle them) (Shopify Admin GraphQL API 2026-04 → 2026-07)</a></p>
+  
+  <a class="permalink" href="#c-8ffdad6f106ddc56" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-33dae3dc24f20734" data-vendor="shopify" data-severity="warning" data-text="shopify enum value 'collectionsortorder.most_relevant' was added (exhaustive switches may not handle it) (shopify admin graphql api 2026-04 → 2026-07)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-04 → 2026-07</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum value 'CollectionSortOrder.MOST_RELEVANT' was added (exhaustive switches may not handle it) (Shopify Admin GraphQL API 2026-04 → 2026-07)</a></p>
+  
+  <a class="permalink" href="#c-33dae3dc24f20734" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-314923dbcded8ac3" data-vendor="shopify" data-severity="warning" data-text="shopify enum value 'discounterrorcode.discount_not_compatible_with_condition_types' was added (exhaustive switches may not handle it) (shopify admin graphql api 2026-04 → 2026-07)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-04 → 2026-07</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum value 'DiscountErrorCode.DISCOUNT_NOT_COMPATIBLE_WITH_CONDITION_TYPES' was added (exhaustive switches may not handle it) (Shopify Admin GraphQL API 2026-04 → 2026-07)</a></p>
+  
+  <a class="permalink" href="#c-314923dbcded8ac3" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-e40101af0f8d3ade" data-vendor="shopify" data-severity="warning" data-text="shopify enum value 'inventorytransfercreateasreadytoshipusererrorcode.invalid_metafields' was added (exhaustive switches may not handle it) (shopify admin graphql api 2026-04 → 2026-07)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-04 → 2026-07</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum value 'InventoryTransferCreateAsReadyToShipUserErrorCode.INVALID_METAFIELDS' was added (exhaustive switches may not handle it) (Shopify Admin GraphQL API 2026-04 → 2026-07)</a></p>
+  
+  <a class="permalink" href="#c-e40101af0f8d3ade" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-f318d13733f7cff8" data-vendor="shopify" data-severity="warning" data-text="shopify enum value 'inventorytransfercreateusererrorcode.invalid_metafields' was added (exhaustive switches may not handle it) (shopify admin graphql api 2026-04 → 2026-07)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-04 → 2026-07</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum value 'InventoryTransferCreateUserErrorCode.INVALID_METAFIELDS' was added (exhaustive switches may not handle it) (Shopify Admin GraphQL API 2026-04 → 2026-07)</a></p>
+  
+  <a class="permalink" href="#c-f318d13733f7cff8" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-13a4635c508632a8" data-vendor="shopify" data-severity="warning" data-text="shopify enum value 'inventorytransferdeleteusererrorcode.invalid_state' was added (exhaustive switches may not handle it) (shopify admin graphql api 2026-04 → 2026-07)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-04 → 2026-07</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum value 'InventoryTransferDeleteUserErrorCode.INVALID_STATE' was added (exhaustive switches may not handle it) (Shopify Admin GraphQL API 2026-04 → 2026-07)</a></p>
+  
+  <a class="permalink" href="#c-13a4635c508632a8" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-90bfff9ab4ee89ba" data-vendor="shopify" data-severity="warning" data-text="shopify enum value 'inventorytransfereditusererrorcode.invalid_metafields' was added (exhaustive switches may not handle it) (shopify admin graphql api 2026-04 → 2026-07)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-04 → 2026-07</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum value 'InventoryTransferEditUserErrorCode.INVALID_METAFIELDS' was added (exhaustive switches may not handle it) (Shopify Admin GraphQL API 2026-04 → 2026-07)</a></p>
+  
+  <a class="permalink" href="#c-90bfff9ab4ee89ba" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-107c9b5aa88e3c4c" data-vendor="shopify" data-severity="warning" data-text="shopify enum value 'marketconditiontype.channel' was added (exhaustive switches may not handle it) (shopify admin graphql api 2026-04 → 2026-07)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-04 → 2026-07</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum value 'MarketConditionType.CHANNEL' was added (exhaustive switches may not handle it) (Shopify Admin GraphQL API 2026-04 → 2026-07)</a></p>
+  
+  <a class="permalink" href="#c-107c9b5aa88e3c4c" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-b44d4b87682e7067" data-vendor="shopify" data-severity="warning" data-text="shopify enum value 'marketcurrencysettingsusererrorcode.adaptive_pricing_requires_local_currencies' was added (exhaustive switches may not handle it) (shopify admin graphql api 2026-04 → 2026-07)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-04 → 2026-07</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum value 'MarketCurrencySettingsUserErrorCode.ADAPTIVE_PRICING_REQUIRES_LOCAL_CURRENCIES' was added (exhaustive switches may not handle it) (Shopify Admin GraphQL API 2026-04 → 2026-07)</a></p>
+  
+  <a class="permalink" href="#c-b44d4b87682e7067" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-b0e5286c182a157e" data-vendor="shopify" data-severity="warning" data-text="shopify enum value 'markettype.channel' was added (exhaustive switches may not handle it) (shopify admin graphql api 2026-04 → 2026-07)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-04 → 2026-07</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum value 'MarketType.CHANNEL' was added (exhaustive switches may not handle it) (Shopify Admin GraphQL API 2026-04 → 2026-07)</a></p>
+  
+  <a class="permalink" href="#c-b0e5286c182a157e" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-348fcc52b8db981e" data-vendor="shopify" data-severity="warning" data-text="shopify enum 'marketusererrorcode' gained 26 values: adaptive_pricing_required_setup_error, adaptive_pricing_requires_local_currencies, adaptive_pricing_requires_managed_markets, b2b_catalog_limit_reached, cannot_activate_market_b2b_catalog_limit_reached, cannot_add_all_subdivisions_for_a_country_to_a_market, cannot_delete_subdivision_market, channel_driver_must_have_channel_specification, channel_market_must_have_single_channel_driver, channel_not_valid_for_channel_market, discount_exceeds_market_limit, discount_not_compatible_with_b2b_market, … (code that switches over them may not handle them) (shopify admin graphql api 2026-04 → 2026-07)  adaptive_pricing_required_setup_error adaptive_pricing_requires_local_currencies adaptive_pricing_requires_managed_markets b2b_catalog_limit_reached cannot_activate_market_b2b_catalog_limit_reached cannot_add_all_subdivisions_for_a_country_to_a_market cannot_delete_subdivision_market channel_driver_must_have_channel_specification channel_market_must_have_single_channel_driver channel_not_valid_for_channel_market discount_exceeds_market_limit discount_not_compatible_with_b2b_market discount_not_market_contextual incompatible_configuration invalid_channel_ids invalid_country_and_subdivision_conditions invalid_customization_for_subdivision_condition invalid_subdivision_format market_manager_not_compatible_with_condition_types missing_subdivision_code mixed_country_subdivisions_not_allowed region_not_supported_for_channel shipping_not_compatible_with_condition_types subdivision_does_not_exist subdivision_market_requires_country_coverage subdivision_must_belong_to_country">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-04 → 2026-07</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum 'MarketUserErrorCode' gained 26 values: ADAPTIVE_PRICING_REQUIRED_SETUP_ERROR, ADAPTIVE_PRICING_REQUIRES_LOCAL_CURRENCIES, ADAPTIVE_PRICING_REQUIRES_MANAGED_MARKETS, B2B_CATALOG_LIMIT_REACHED, CANNOT_ACTIVATE_MARKET_B2B_CATALOG_LIMIT_REACHED, CANNOT_ADD_ALL_SUBDIVISIONS_FOR_A_COUNTRY_TO_A_MARKET, CANNOT_DELETE_SUBDIVISION_MARKET, CHANNEL_DRIVER_MUST_HAVE_CHANNEL_SPECIFICATION, CHANNEL_MARKET_MUST_HAVE_SINGLE_CHANNEL_DRIVER, CHANNEL_NOT_VALID_FOR_CHANNEL_MARKET, DISCOUNT_EXCEEDS_MARKET_LIMIT, DISCOUNT_NOT_COMPATIBLE_WITH_B2B_MARKET, … (code that switches over them may not handle them) (Shopify Admin GraphQL API 2026-04 → 2026-07)</a></p>
+  <details class="ops"><summary>26 values</summary><ul><li><code>ADAPTIVE_PRICING_REQUIRED_SETUP_ERROR</code></li><li><code>ADAPTIVE_PRICING_REQUIRES_LOCAL_CURRENCIES</code></li><li><code>ADAPTIVE_PRICING_REQUIRES_MANAGED_MARKETS</code></li><li><code>B2B_CATALOG_LIMIT_REACHED</code></li><li><code>CANNOT_ACTIVATE_MARKET_B2B_CATALOG_LIMIT_REACHED</code></li><li><code>CANNOT_ADD_ALL_SUBDIVISIONS_FOR_A_COUNTRY_TO_A_MARKET</code></li><li><code>CANNOT_DELETE_SUBDIVISION_MARKET</code></li><li><code>CHANNEL_DRIVER_MUST_HAVE_CHANNEL_SPECIFICATION</code></li><li><code>CHANNEL_MARKET_MUST_HAVE_SINGLE_CHANNEL_DRIVER</code></li><li><code>CHANNEL_NOT_VALID_FOR_CHANNEL_MARKET</code></li><li><code>DISCOUNT_EXCEEDS_MARKET_LIMIT</code></li><li><code>DISCOUNT_NOT_COMPATIBLE_WITH_B2B_MARKET</code></li><li><code>DISCOUNT_NOT_MARKET_CONTEXTUAL</code></li><li><code>INCOMPATIBLE_CONFIGURATION</code></li><li><code>INVALID_CHANNEL_IDS</code></li><li><code>INVALID_COUNTRY_AND_SUBDIVISION_CONDITIONS</code></li><li><code>INVALID_CUSTOMIZATION_FOR_SUBDIVISION_CONDITION</code></li><li><code>INVALID_SUBDIVISION_FORMAT</code></li><li><code>MARKET_MANAGER_NOT_COMPATIBLE_WITH_CONDITION_TYPES</code></li><li><code>MISSING_SUBDIVISION_CODE</code></li><li><code>MIXED_COUNTRY_SUBDIVISIONS_NOT_ALLOWED</code></li><li><code>REGION_NOT_SUPPORTED_FOR_CHANNEL</code></li><li><code>SHIPPING_NOT_COMPATIBLE_WITH_CONDITION_TYPES</code></li><li><code>SUBDIVISION_DOES_NOT_EXIST</code></li><li><code>SUBDIVISION_MARKET_REQUIRES_COUNTRY_COVERAGE</code></li><li><code>SUBDIVISION_MUST_BELONG_TO_COUNTRY</code></li></ul></details>
+  <a class="permalink" href="#c-348fcc52b8db981e" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-7b2482f7ee4e3ab1" data-vendor="shopify" data-severity="warning" data-text="shopify enum value 'metafieldownertype.transfer' was added (exhaustive switches may not handle it) (shopify admin graphql api 2026-04 → 2026-07)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-04 → 2026-07</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum value 'MetafieldOwnerType.TRANSFER' was added (exhaustive switches may not handle it) (Shopify Admin GraphQL API 2026-04 → 2026-07)</a></p>
+  
+  <a class="permalink" href="#c-7b2482f7ee4e3ab1" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-d4e24543cec0dd69" data-vendor="shopify" data-severity="warning" data-text="shopify enum value 'onlinestorethemefilesusererrorscode.theme_contextualization_not_compatible_with_condition_types' was added (exhaustive switches may not handle it) (shopify admin graphql api 2026-04 → 2026-07)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-04 → 2026-07</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum value 'OnlineStoreThemeFilesUserErrorsCode.THEME_CONTEXTUALIZATION_NOT_COMPATIBLE_WITH_CONDITION_TYPES' was added (exhaustive switches may not handle it) (Shopify Admin GraphQL API 2026-04 → 2026-07)</a></p>
+  
+  <a class="permalink" href="#c-d4e24543cec0dd69" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-2428b9154f0beb9e" data-vendor="shopify" data-severity="warning" data-text="shopify enum value 'productvariantsbulkcreateusererrorcode.local_currency_gift_card_price_must_be_zero' was added (exhaustive switches may not handle it) (shopify admin graphql api 2026-04 → 2026-07)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-04 → 2026-07</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum value 'ProductVariantsBulkCreateUserErrorCode.LOCAL_CURRENCY_GIFT_CARD_PRICE_MUST_BE_ZERO' was added (exhaustive switches may not handle it) (Shopify Admin GraphQL API 2026-04 → 2026-07)</a></p>
+  
+  <a class="permalink" href="#c-2428b9154f0beb9e" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-25d205d55f4d3221" data-vendor="shopify" data-severity="warning" data-text="shopify enum value 'productvariantsbulkupdateusererrorcode.local_currency_gift_card_price_must_be_zero' was added (exhaustive switches may not handle it) (shopify admin graphql api 2026-04 → 2026-07)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-04 → 2026-07</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum value 'ProductVariantsBulkUpdateUserErrorCode.LOCAL_CURRENCY_GIFT_CARD_PRICE_MUST_BE_ZERO' was added (exhaustive switches may not handle it) (Shopify Admin GraphQL API 2026-04 → 2026-07)</a></p>
+  
+  <a class="permalink" href="#c-25d205d55f4d3221" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-98c7e18a3821e447" data-vendor="shopify" data-severity="warning" data-text="shopify enum 'publicationusererrorcode' gained 4 values: cannot_combine_products_and_variants, product_lock_error, variants_belong_to_multiple_products, variant_publishing_unsupported_product_type (code that switches over them may not handle them) (shopify admin graphql api 2026-04 → 2026-07)  cannot_combine_products_and_variants product_lock_error variants_belong_to_multiple_products variant_publishing_unsupported_product_type">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-04 → 2026-07</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum 'PublicationUserErrorCode' gained 4 values: CANNOT_COMBINE_PRODUCTS_AND_VARIANTS, PRODUCT_LOCK_ERROR, VARIANTS_BELONG_TO_MULTIPLE_PRODUCTS, VARIANT_PUBLISHING_UNSUPPORTED_PRODUCT_TYPE (code that switches over them may not handle them) (Shopify Admin GraphQL API 2026-04 → 2026-07)</a></p>
+  
+  <a class="permalink" href="#c-98c7e18a3821e447" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-0ec4474ef581eeba" data-vendor="shopify" data-severity="warning" data-text="shopify enum 'subscriptionbillingattempterrorcode' gained 5 values: incorrect_cvc, incorrect_pin, invalid_amount, invalid_cvc, invalid_request (code that switches over them may not handle them) (shopify admin graphql api 2026-04 → 2026-07)  incorrect_cvc incorrect_pin invalid_amount invalid_cvc invalid_request">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-04 → 2026-07</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum 'SubscriptionBillingAttemptErrorCode' gained 5 values: INCORRECT_CVC, INCORRECT_PIN, INVALID_AMOUNT, INVALID_CVC, INVALID_REQUEST (code that switches over them may not handle them) (Shopify Admin GraphQL API 2026-04 → 2026-07)</a></p>
+  
+  <a class="permalink" href="#c-0ec4474ef581eeba" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-d59f0af5c07abed2" data-vendor="shopify" data-severity="warning" data-text="shopify enum 'subscriptionbillingattemptpaymenterrorcode' gained 5 values: incorrect_cvc, incorrect_pin, invalid_amount, invalid_cvc, invalid_request (code that switches over them may not handle them) (shopify admin graphql api 2026-04 → 2026-07)  incorrect_cvc incorrect_pin invalid_amount invalid_cvc invalid_request">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-04 → 2026-07</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum 'SubscriptionBillingAttemptPaymentErrorCode' gained 5 values: INCORRECT_CVC, INCORRECT_PIN, INVALID_AMOUNT, INVALID_CVC, INVALID_REQUEST (code that switches over them may not handle them) (Shopify Admin GraphQL API 2026-04 → 2026-07)</a></p>
+  
+  <a class="permalink" href="#c-d59f0af5c07abed2" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-56818b58235c70f7" data-vendor="shopify" data-severity="warning" data-text="shopify enum 'webhooksubscriptiontopic' gained 2 values: customers_whats_app_marketing_consent_update, inventory_transfers_updated (code that switches over them may not handle them) (shopify admin graphql api 2026-04 → 2026-07)  customers_whats_app_marketing_consent_update inventory_transfers_updated">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-04 → 2026-07</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum 'WebhookSubscriptionTopic' gained 2 values: CUSTOMERS_WHATS_APP_MARKETING_CONSENT_UPDATE, INVENTORY_TRANSFERS_UPDATED (code that switches over them may not handle them) (Shopify Admin GraphQL API 2026-04 → 2026-07)</a></p>
+  
+  <a class="permalink" href="#c-56818b58235c70f7" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-88d306ed619bfccc" data-vendor="shopify" data-severity="warning" data-text="shopify field 'collection.ruleset' is deprecated: use `sources` instead. (shopify admin graphql api 2026-04 → 2026-07)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-04 → 2026-07</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Field 'Collection.ruleSet' is deprecated: Use <code>sources</code> instead. (Shopify Admin GraphQL API 2026-04 → 2026-07)</a></p>
+  <p class="summary">Use <code>sources</code> instead.</p>
+  <a class="permalink" href="#c-88d306ed619bfccc" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-f56ce21ae7905ddd" data-vendor="shopify" data-severity="warning" data-text="shopify field 'queryroot.collectionrulesconditions' is deprecated: use `collectionsourceinclusioncondition*` and `collectionsourceexclusioncondition*` types instead. (shopify admin graphql api 2026-04 → 2026-07)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-04 → 2026-07</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Field 'QueryRoot.collectionRulesConditions' is deprecated: Use <code>CollectionSourceInclusionCondition*</code> and <code>CollectionSourceExclusionCondition*</code> types instead. (Shopify Admin GraphQL API 2026-04 → 2026-07)</a></p>
+  <p class="summary">Use <code>CollectionSourceInclusionCondition*</code> and <code>CollectionSourceExclusionCondition*</code> types instead.</p>
+  <a class="permalink" href="#c-f56ce21ae7905ddd" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-b220d7fdf151f579" data-vendor="shopify" data-severity="warning" data-text="shopify input field 'giftcardcreateinput.initialvalue' is deprecated: use `initialamount` instead. (shopify admin graphql api 2026-04 → 2026-07)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-04 → 2026-07</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Input field 'GiftCardCreateInput.initialValue' is deprecated: Use <code>initialAmount</code> instead. (Shopify Admin GraphQL API 2026-04 → 2026-07)</a></p>
+  <p class="summary">Use <code>initialAmount</code> instead.</p>
+  <a class="permalink" href="#c-b220d7fdf151f579" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-9e4640890f382eaa" data-vendor="shopify" data-severity="warning" data-text="shopify input field 'marketingengagementinput.iscumulative' default changed from none to false (shopify admin graphql api 2026-04 → 2026-07)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-04 → 2026-07</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Input field 'MarketingEngagementInput.isCumulative' default changed from none to false (Shopify Admin GraphQL API 2026-04 → 2026-07)</a></p>
+  
+  <a class="permalink" href="#c-9e4640890f382eaa" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-f6d07b23065c46f6" data-vendor="shopify" data-severity="warning" data-text="shopify input field 'marketingengagementinput.iscumulative' is deprecated: cumulative metrics are being phased out. send non-cumulative engagement metrics instead (values aggregated over the single day indicated in `occurredon`, with `iscumulative: false`). existing activities that have been sending cumulative metrics can migrate to non-cumulative at any time. (shopify admin graphql api 2026-04 → 2026-07)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-04 → 2026-07</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Input field 'MarketingEngagementInput.isCumulative' is deprecated: Cumulative metrics are being phased out. Send non-cumulative engagement metrics instead (values aggregated over the single day indicated in <code>occurredOn</code>, with <code>isCumulative: false</code>). Existing activities that have been sending cumulative metrics can migrate to non-cumulative at any time. (Shopify Admin GraphQL API 2026-04 → 2026-07)</a></p>
+  <p class="summary">Cumulative metrics are being phased out. Send non-cumulative engagement metrics instead (values aggregated over the single day indicated in <code>occurredOn</code>, with <code>isCumulative: false</code>). Existing activities that have been sending cumulative metrics can migrate to non-cumulative at any time.</p>
+  <a class="permalink" href="#c-f6d07b23065c46f6" aria-label="Link to this change">#</a>
+</li></ol></section>
+<section class="day" aria-labelledby="d-2026-04-01"><h3 id="d-2026-04-01"><time datetime="2026-04-01">Wed, Apr 1, 2026</time> <span class="n">30 changes</span></h3><ol class="changes"><li class="change" id="c-dff89f80fda6f335" data-vendor="shopify" data-severity="breaking" data-text="shopify argument 'leavelegacymodeprofiles' was removed from field 'mutation.deliveryprofileupdate' (it was deprecated: legacy mode profiles are no longer supported. this will be removed in 2026-04.) (shopify admin graphql api 2026-01 → 2026-04)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-01 → 2026-04</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Argument 'leaveLegacyModeProfiles' was removed from field 'Mutation.deliveryProfileUpdate' (it was deprecated: Legacy mode profiles are no longer supported. This will be removed in 2026-04.) (Shopify Admin GraphQL API 2026-01 → 2026-04)</a></p>
+  
+  <a class="permalink" href="#c-dff89f80fda6f335" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-5407a4f2979e322c" data-vendor="shopify" data-severity="breaking" data-text="shopify argument 'permitsskusharing' was removed from field 'mutation.fulfillmentservicecreate' (it was deprecated: fulfillment services are all migrating to permit sku sharing. setting permits sku sharing to false [is no longer supported](https://shopify.dev/changelog/setting-permitsskusharing-argument-to-false-when-creating-a-fulfillment-service-returns-an-error). as of api version `2026-04` this argument will be removed.) (shopify admin graphql api 2026-01 → 2026-04)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-01 → 2026-04</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Argument 'permitsSkuSharing' was removed from field 'Mutation.fulfillmentServiceCreate' (it was deprecated: Fulfillment services are all migrating to permit SKU sharing. Setting permits SKU sharing to false [is no longer supported](https://shopify.dev/changelog/setting-permitsskusharing-argument-to-false-when-creating-a-fulfillment-service-returns-an-error). As of API version <code>2026-04</code> this argument will be removed.) (Shopify Admin GraphQL API 2026-01 → 2026-04)</a></p>
+  
+  <a class="permalink" href="#c-5407a4f2979e322c" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-5ce38eee8b101d2c" data-vendor="shopify" data-severity="breaking" data-text="shopify argument 'permitsskusharing' was removed from field 'mutation.fulfillmentserviceupdate' (it was deprecated: fulfillment services are all migrating to permit sku sharing. setting `permitsskusharing` to false is no longer supported. as of api version `2026-04` this argument will be removed.) (shopify admin graphql api 2026-01 → 2026-04)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-01 → 2026-04</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Argument 'permitsSkuSharing' was removed from field 'Mutation.fulfillmentServiceUpdate' (it was deprecated: Fulfillment services are all migrating to permit SKU sharing. Setting <code>permitsSkuSharing</code> to false is no longer supported. As of API version <code>2026-04</code> this argument will be removed.) (Shopify Admin GraphQL API 2026-01 → 2026-04)</a></p>
+  
+  <a class="permalink" href="#c-5ce38eee8b101d2c" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-86dfd2c67afabe01" data-vendor="shopify" data-severity="breaking" data-text="shopify argument 'setting' was removed from field 'mutation.deliverysettingupdate' (shopify admin graphql api 2026-01 → 2026-04)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-01 → 2026-04</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Argument 'setting' was removed from field 'Mutation.deliverySettingUpdate' (Shopify Admin GraphQL API 2026-01 → 2026-04)</a></p>
+  
+  <a class="permalink" href="#c-86dfd2c67afabe01" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-919788795edd9e96" data-vendor="shopify" data-severity="breaking" data-text="shopify field 'deliveryprofile.legacymode' was removed (it was deprecated: legacy mode profiles are no longer supported. this will be removed in 2026-04.) (shopify admin graphql api 2026-01 → 2026-04)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-01 → 2026-04</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Field 'DeliveryProfile.legacyMode' was removed (it was deprecated: Legacy mode profiles are no longer supported. This will be removed in 2026-04.) (Shopify Admin GraphQL API 2026-01 → 2026-04)</a></p>
+  <p class="summary">Legacy mode profiles are no longer supported. This will be removed in 2026-04.</p>
+  <a class="permalink" href="#c-919788795edd9e96" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-9c5c41b0eb08cd29" data-vendor="shopify" data-severity="breaking" data-text="shopify field 'deliverysettingupdatepayload.setting' was removed (shopify admin graphql api 2026-01 → 2026-04)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-01 → 2026-04</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Field 'DeliverySettingUpdatePayload.setting' was removed (Shopify Admin GraphQL API 2026-01 → 2026-04)</a></p>
+  
+  <a class="permalink" href="#c-9c5c41b0eb08cd29" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-49b9691afee960cf" data-vendor="shopify" data-severity="breaking" data-text="shopify field 'fulfillmentordercancelpayload.usererrors' changed type from '[usererror!]!' to '[fulfillmentordercancelerror!]!' (shopify admin graphql api 2026-01 → 2026-04)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-01 → 2026-04</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Field 'FulfillmentOrderCancelPayload.userErrors' changed type from '[UserError!]!' to '[FulfillmentOrderCancelError!]!' (Shopify Admin GraphQL API 2026-01 → 2026-04)</a></p>
+  
+  <a class="permalink" href="#c-49b9691afee960cf" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-8514676373a1fbc3" data-vendor="shopify" data-severity="breaking" data-text="shopify field 'fulfillmentordermovepayload.usererrors' changed type from '[usererror!]!' to '[fulfillmentordermovefulfillmentordermoveusererror!]!' (shopify admin graphql api 2026-01 → 2026-04)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-01 → 2026-04</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Field 'FulfillmentOrderMovePayload.userErrors' changed type from '[UserError!]!' to '[FulfillmentOrderMoveFulfillmentOrderMoveUserError!]!' (Shopify Admin GraphQL API 2026-01 → 2026-04)</a></p>
+  
+  <a class="permalink" href="#c-8514676373a1fbc3" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-58f12edf9f82182b" data-vendor="shopify" data-severity="breaking" data-text="shopify field 'fulfillmentservice.permitsskusharing' was removed (it was deprecated: fulfillment services are all migrating to permit sku sharing. setting permits sku sharing to false [is no longer supported](https://shopify.dev/changelog/setting-permitsskusharing-argument-to-false-when-creating-a-fulfillment-service-returns-an-error). as of api version `2026-04` this field will be removed.) (shopify admin graphql api 2026-01 → 2026-04)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-01 → 2026-04</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Field 'FulfillmentService.permitsSkuSharing' was removed (it was deprecated: Fulfillment services are all migrating to permit SKU sharing. Setting permits SKU sharing to false [is no longer supported](https://shopify.dev/changelog/setting-permitsskusharing-argument-to-false-when-creating-a-fulfillment-service-returns-an-error). As of API version <code>2026-04</code> this field will be removed.) (Shopify Admin GraphQL API 2026-01 → 2026-04)</a></p>
+  <p class="summary">Fulfillment services are all migrating to permit SKU sharing.
+Setting permits SKU sharing to false [is no longer supported](https://shopify.dev/changelog/setting-permitsskusharing-argument-to-false-when-creating-a-fulfillment-service-returns-an-error).
+As of API version <code>2026-04</code> this field will be removed.
+</p>
+  <a class="permalink" href="#c-58f12edf9f82182b" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-9989bfc49c58f9a1" data-vendor="shopify" data-severity="breaking" data-text="shopify field 'queryroot.deliverysettings' was removed (shopify admin graphql api 2026-01 → 2026-04)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-01 → 2026-04</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Field 'QueryRoot.deliverySettings' was removed (Shopify Admin GraphQL API 2026-01 → 2026-04)</a></p>
+  
+  <a class="permalink" href="#c-9989bfc49c58f9a1" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-58e1c32c1cb39b5d" data-vendor="shopify" data-severity="breaking" data-text="shopify field 'shoppolicy.createdat' changed type from 'date!' to 'datetime!' (shopify admin graphql api 2026-01 → 2026-04)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-01 → 2026-04</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Field 'ShopPolicy.createdAt' changed type from 'Date!' to 'DateTime!' (Shopify Admin GraphQL API 2026-01 → 2026-04)</a></p>
+  
+  <a class="permalink" href="#c-58e1c32c1cb39b5d" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-72f0813350558362" data-vendor="shopify" data-severity="breaking" data-text="shopify field 'shoppolicy.updatedat' changed type from 'date!' to 'datetime!' (shopify admin graphql api 2026-01 → 2026-04)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-01 → 2026-04</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Field 'ShopPolicy.updatedAt' changed type from 'Date!' to 'DateTime!' (Shopify Admin GraphQL API 2026-01 → 2026-04)</a></p>
+  
+  <a class="permalink" href="#c-72f0813350558362" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-4456d31cbe484bfc" data-vendor="shopify" data-severity="breaking" data-text="shopify field 'shopifypaymentsdispute.evidencedueby' changed type from 'date' to 'datetime' (shopify admin graphql api 2026-01 → 2026-04)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-01 → 2026-04</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Field 'ShopifyPaymentsDispute.evidenceDueBy' changed type from 'Date' to 'DateTime' (Shopify Admin GraphQL API 2026-01 → 2026-04)</a></p>
+  
+  <a class="permalink" href="#c-4456d31cbe484bfc" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-5e79623b635c7564" data-vendor="shopify" data-severity="breaking" data-text="shopify field 'shopifypaymentsdispute.evidencesenton' changed type from 'date' to 'datetime' (shopify admin graphql api 2026-01 → 2026-04)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-01 → 2026-04</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Field 'ShopifyPaymentsDispute.evidenceSentOn' changed type from 'Date' to 'DateTime' (Shopify Admin GraphQL API 2026-01 → 2026-04)</a></p>
+  
+  <a class="permalink" href="#c-5e79623b635c7564" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-c49bc1a7c3d662a3" data-vendor="shopify" data-severity="breaking" data-text="shopify field 'shopifypaymentsdispute.finalizedon' changed type from 'date' to 'datetime' (shopify admin graphql api 2026-01 → 2026-04)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-01 → 2026-04</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Field 'ShopifyPaymentsDispute.finalizedOn' changed type from 'Date' to 'DateTime' (Shopify Admin GraphQL API 2026-01 → 2026-04)</a></p>
+  
+  <a class="permalink" href="#c-c49bc1a7c3d662a3" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-9610a3f6421da025" data-vendor="shopify" data-severity="breaking" data-text="shopify input field 'inventoryquantityinput.comparequantity' was removed (it was deprecated: use `changefromquantity` instead. this will be removed in 2026-04.) (shopify admin graphql api 2026-01 → 2026-04)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-01 → 2026-04</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Input field 'InventoryQuantityInput.compareQuantity' was removed (it was deprecated: Use <code>changeFromQuantity</code> instead. This will be removed in 2026-04.) (Shopify Admin GraphQL API 2026-01 → 2026-04)</a></p>
+  
+  <a class="permalink" href="#c-9610a3f6421da025" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-13e8a9473d02ed90" data-vendor="shopify" data-severity="breaking" data-text="shopify input field 'inventorysetquantitiesinput.ignorecomparequantity' was removed (it was deprecated: instead of opting out of quantity comparison checks by passing in `ignorecomparequantity: true`, you can now opt out by explicitly passing in a null value to `inventoryquantityinput.changefromquantity`. this field will be removed in `2026-04`.) (shopify admin graphql api 2026-01 → 2026-04)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-01 → 2026-04</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Input field 'InventorySetQuantitiesInput.ignoreCompareQuantity' was removed (it was deprecated: Instead of opting out of quantity comparison checks by passing in <code>ignoreCompareQuantity: true</code>, you can now opt out by explicitly passing in a null value to <code>InventoryQuantityInput.changeFromQuantity</code>. This field will be removed in <code>2026-04</code>.) (Shopify Admin GraphQL API 2026-01 → 2026-04)</a></p>
+  
+  <a class="permalink" href="#c-13e8a9473d02ed90" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-1f7e8a0a9d796880" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'deliverylegacymodeblocked' was removed (shopify admin graphql api 2026-01 → 2026-04)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-01 → 2026-04</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'DeliveryLegacyModeBlocked' was removed (Shopify Admin GraphQL API 2026-01 → 2026-04)</a></p>
+  
+  <a class="permalink" href="#c-1f7e8a0a9d796880" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-6d6c0ccd71bf3518" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'deliverylegacymodeblockedreason' was removed (shopify admin graphql api 2026-01 → 2026-04)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-01 → 2026-04</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'DeliveryLegacyModeBlockedReason' was removed (Shopify Admin GraphQL API 2026-01 → 2026-04)</a></p>
+  
+  <a class="permalink" href="#c-6d6c0ccd71bf3518" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-2e273cbaf2639ead" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'deliverysetting' was removed (shopify admin graphql api 2026-01 → 2026-04)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-01 → 2026-04</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'DeliverySetting' was removed (Shopify Admin GraphQL API 2026-01 → 2026-04)</a></p>
+  
+  <a class="permalink" href="#c-2e273cbaf2639ead" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-1ad9e4234e99fe22" data-vendor="shopify" data-severity="breaking" data-text="shopify type 'deliverysettinginput' was removed (shopify admin graphql api 2026-01 → 2026-04)  ">
+  <div class="meta"><span class="sev sev-breaking">Breaking</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-01 → 2026-04</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Type 'DeliverySettingInput' was removed (Shopify Admin GraphQL API 2026-01 → 2026-04)</a></p>
+  
+  <a class="permalink" href="#c-1ad9e4234e99fe22" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-8862f29ac68c1c1e" data-vendor="shopify" data-severity="warning" data-text="shopify enum value 'carterrorcode.merchandise_line_transformers_run_error' was added (exhaustive switches may not handle it) (shopify storefront api 2026-01 → 2026-04)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-01 → 2026-04</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum value 'CartErrorCode.MERCHANDISE_LINE_TRANSFORMERS_RUN_ERROR' was added (exhaustive switches may not handle it) (Shopify Storefront API 2026-01 → 2026-04)</a></p>
+  
+  <a class="permalink" href="#c-8862f29ac68c1c1e" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-dc01555c8ec11068" data-vendor="shopify" data-severity="warning" data-text="shopify enum 'checkoutbrandingcolorschemeselection' gained 2 values: color_scheme5, color_scheme6 (code that switches over them may not handle them) (shopify admin graphql api 2026-01 → 2026-04)  color_scheme5 color_scheme6">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-01 → 2026-04</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum 'CheckoutBrandingColorSchemeSelection' gained 2 values: COLOR_SCHEME5, COLOR_SCHEME6 (code that switches over them may not handle them) (Shopify Admin GraphQL API 2026-01 → 2026-04)</a></p>
+  
+  <a class="permalink" href="#c-dc01555c8ec11068" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-f6a8610a94995ca1" data-vendor="shopify" data-severity="warning" data-text="shopify enum 'columndatatype' gained 8 values: color, cumulative, entity, geo_coordinate, multiplier, rating, string_identity, unitless_scalar (code that switches over them may not handle them) (shopify admin graphql api 2026-01 → 2026-04)  color cumulative entity geo_coordinate multiplier rating string_identity unitless_scalar">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-01 → 2026-04</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum 'ColumnDataType' gained 8 values: COLOR, CUMULATIVE, ENTITY, GEO_COORDINATE, MULTIPLIER, RATING, STRING_IDENTITY, UNITLESS_SCALAR (code that switches over them may not handle them) (Shopify Admin GraphQL API 2026-01 → 2026-04)</a></p>
+  
+  <a class="permalink" href="#c-f6a8610a94995ca1" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-1e20efdb58952466" data-vendor="shopify" data-severity="warning" data-text="shopify enum 'discounterrorcode' gained 7 values: invalid_product_discounts_false_with_existing_tags_on_same_cart_line, invalid_product_discounts_with_tags_on_same_cart_line_for_discount_class, invalid_product_discounts_with_tags_on_same_cart_line_without_product_discounts, invalid_tag_length, product_discounts_with_tags_on_same_cart_line_not_entitled, too_many_product_discounts_with_tags_on_same_cart_line, too_many_tags (code that switches over them may not handle them) (shopify admin graphql api 2026-01 → 2026-04)  invalid_product_discounts_false_with_existing_tags_on_same_cart_line invalid_product_discounts_with_tags_on_same_cart_line_for_discount_class invalid_product_discounts_with_tags_on_same_cart_line_without_product_discounts invalid_tag_length product_discounts_with_tags_on_same_cart_line_not_entitled too_many_product_discounts_with_tags_on_same_cart_line too_many_tags">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-01 → 2026-04</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum 'DiscountErrorCode' gained 7 values: INVALID_PRODUCT_DISCOUNTS_FALSE_WITH_EXISTING_TAGS_ON_SAME_CART_LINE, INVALID_PRODUCT_DISCOUNTS_WITH_TAGS_ON_SAME_CART_LINE_FOR_DISCOUNT_CLASS, INVALID_PRODUCT_DISCOUNTS_WITH_TAGS_ON_SAME_CART_LINE_WITHOUT_PRODUCT_DISCOUNTS, INVALID_TAG_LENGTH, PRODUCT_DISCOUNTS_WITH_TAGS_ON_SAME_CART_LINE_NOT_ENTITLED, TOO_MANY_PRODUCT_DISCOUNTS_WITH_TAGS_ON_SAME_CART_LINE, TOO_MANY_TAGS (code that switches over them may not handle them) (Shopify Admin GraphQL API 2026-01 → 2026-04)</a></p>
+  
+  <a class="permalink" href="#c-1e20efdb58952466" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-4ddb3c6db72a0f5b" data-vendor="shopify" data-severity="warning" data-text="shopify enum value 'disputestatus.prevented' was added (exhaustive switches may not handle it) (shopify admin graphql api 2026-01 → 2026-04)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-01 → 2026-04</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum value 'DisputeStatus.PREVENTED' was added (exhaustive switches may not handle it) (Shopify Admin GraphQL API 2026-01 → 2026-04)</a></p>
+  
+  <a class="permalink" href="#c-4ddb3c6db72a0f5b" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-883df025b426678f" data-vendor="shopify" data-severity="warning" data-text="shopify enum value 'fulfillmentorderaction.report_progress' was added (exhaustive switches may not handle it) (shopify admin graphql api 2026-01 → 2026-04)  ">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-01 → 2026-04</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum value 'FulfillmentOrderAction.REPORT_PROGRESS' was added (exhaustive switches may not handle it) (Shopify Admin GraphQL API 2026-01 → 2026-04)</a></p>
+  
+  <a class="permalink" href="#c-883df025b426678f" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-d8774e08240f2e89" data-vendor="shopify" data-severity="warning" data-text="shopify enum 'ordertransactionerrorcode' gained 20 values: amount_too_large, amount_too_small, authentication_failed, authentication_required, authorization_expired, cancelled_payment, card_testing, do_not_honor, fraud_suspected, instrument_declined, insufficient_funds, invalid_currency, … (code that switches over them may not handle them) (shopify admin graphql api 2026-01 → 2026-04)  amount_too_large amount_too_small authentication_failed authentication_required authorization_expired cancelled_payment card_testing do_not_honor fraud_suspected instrument_declined insufficient_funds invalid_currency invalid_payment_method invalid_purchase_type merchant_account_error merchant_rule payment_method_unsupported payment_provider_error retry_declined transaction_limit_exceeded">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-01 → 2026-04</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum 'OrderTransactionErrorCode' gained 20 values: AMOUNT_TOO_LARGE, AMOUNT_TOO_SMALL, AUTHENTICATION_FAILED, AUTHENTICATION_REQUIRED, AUTHORIZATION_EXPIRED, CANCELLED_PAYMENT, CARD_TESTING, DO_NOT_HONOR, FRAUD_SUSPECTED, INSTRUMENT_DECLINED, INSUFFICIENT_FUNDS, INVALID_CURRENCY, … (code that switches over them may not handle them) (Shopify Admin GraphQL API 2026-01 → 2026-04)</a></p>
+  <details class="ops"><summary>20 values</summary><ul><li><code>AMOUNT_TOO_LARGE</code></li><li><code>AMOUNT_TOO_SMALL</code></li><li><code>AUTHENTICATION_FAILED</code></li><li><code>AUTHENTICATION_REQUIRED</code></li><li><code>AUTHORIZATION_EXPIRED</code></li><li><code>CANCELLED_PAYMENT</code></li><li><code>CARD_TESTING</code></li><li><code>DO_NOT_HONOR</code></li><li><code>FRAUD_SUSPECTED</code></li><li><code>INSTRUMENT_DECLINED</code></li><li><code>INSUFFICIENT_FUNDS</code></li><li><code>INVALID_CURRENCY</code></li><li><code>INVALID_PAYMENT_METHOD</code></li><li><code>INVALID_PURCHASE_TYPE</code></li><li><code>MERCHANT_ACCOUNT_ERROR</code></li><li><code>MERCHANT_RULE</code></li><li><code>PAYMENT_METHOD_UNSUPPORTED</code></li><li><code>PAYMENT_PROVIDER_ERROR</code></li><li><code>RETRY_DECLINED</code></li><li><code>TRANSACTION_LIMIT_EXCEEDED</code></li></ul></details>
+  <a class="permalink" href="#c-d8774e08240f2e89" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-d72578f49b0c1b6d" data-vendor="shopify" data-severity="warning" data-text="shopify enum 'subscriptionbillingattempterrorcode' gained 27 values: amount_too_large, authentication_failed, authentication_required, call_issuer, cancelled_payment, card_declined, confirmation_rejected, do_not_honor, expired_buyer_action, expired_card, generic_error, incorrect_address, … (code that switches over them may not handle them) (shopify admin graphql api 2026-01 → 2026-04)  amount_too_large authentication_failed authentication_required call_issuer cancelled_payment card_declined confirmation_rejected do_not_honor expired_buyer_action expired_card generic_error incorrect_address incorrect_number incorrect_zip invalid_currency invalid_expiry_date invalid_number invalid_purchase_type merchant_account_error merchant_rule off_session_rejected payment_method_not_specified payment_method_unsupported payment_provider_error processing_error retry_declined transaction_limit_exceeded">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-01 → 2026-04</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum 'SubscriptionBillingAttemptErrorCode' gained 27 values: AMOUNT_TOO_LARGE, AUTHENTICATION_FAILED, AUTHENTICATION_REQUIRED, CALL_ISSUER, CANCELLED_PAYMENT, CARD_DECLINED, CONFIRMATION_REJECTED, DO_NOT_HONOR, EXPIRED_BUYER_ACTION, EXPIRED_CARD, GENERIC_ERROR, INCORRECT_ADDRESS, … (code that switches over them may not handle them) (Shopify Admin GraphQL API 2026-01 → 2026-04)</a></p>
+  <details class="ops"><summary>27 values</summary><ul><li><code>AMOUNT_TOO_LARGE</code></li><li><code>AUTHENTICATION_FAILED</code></li><li><code>AUTHENTICATION_REQUIRED</code></li><li><code>CALL_ISSUER</code></li><li><code>CANCELLED_PAYMENT</code></li><li><code>CARD_DECLINED</code></li><li><code>CONFIRMATION_REJECTED</code></li><li><code>DO_NOT_HONOR</code></li><li><code>EXPIRED_BUYER_ACTION</code></li><li><code>EXPIRED_CARD</code></li><li><code>GENERIC_ERROR</code></li><li><code>INCORRECT_ADDRESS</code></li><li><code>INCORRECT_NUMBER</code></li><li><code>INCORRECT_ZIP</code></li><li><code>INVALID_CURRENCY</code></li><li><code>INVALID_EXPIRY_DATE</code></li><li><code>INVALID_NUMBER</code></li><li><code>INVALID_PURCHASE_TYPE</code></li><li><code>MERCHANT_ACCOUNT_ERROR</code></li><li><code>MERCHANT_RULE</code></li><li><code>OFF_SESSION_REJECTED</code></li><li><code>PAYMENT_METHOD_NOT_SPECIFIED</code></li><li><code>PAYMENT_METHOD_UNSUPPORTED</code></li><li><code>PAYMENT_PROVIDER_ERROR</code></li><li><code>PROCESSING_ERROR</code></li><li><code>RETRY_DECLINED</code></li><li><code>TRANSACTION_LIMIT_EXCEEDED</code></li></ul></details>
+  <a class="permalink" href="#c-d72578f49b0c1b6d" aria-label="Link to this change">#</a>
+</li>
+<li class="change" id="c-3f453f7bbc4f63ed" data-vendor="shopify" data-severity="warning" data-text="shopify enum 'webhooksubscriptiontopic' gained 2 values: fulfillment_orders_manually_reported_progress_stopped, fulfillment_orders_progress_reported (code that switches over them may not handle them) (shopify admin graphql api 2026-01 → 2026-04)  fulfillment_orders_manually_reported_progress_stopped fulfillment_orders_progress_reported">
+  <div class="meta"><span class="sev sev-warning">Warning</span><span class="vendor">Shopify</span><span class="src">GraphQL schema</span><span class="ver">API version 2026-01 → 2026-04</span></div>
+  <p class="title"><a href="https://shopify.dev/docs/api/release-notes" rel="noopener">Enum 'WebhookSubscriptionTopic' gained 2 values: FULFILLMENT_ORDERS_MANUALLY_REPORTED_PROGRESS_STOPPED, FULFILLMENT_ORDERS_PROGRESS_REPORTED (code that switches over them may not handle them) (Shopify Admin GraphQL API 2026-01 → 2026-04)</a></p>
+  
+  <a class="permalink" href="#c-3f453f7bbc4f63ed" aria-label="Link to this change">#</a>
 </li></ol></section>
   </div>
   <p class="empty" id="no-match" hidden>Nothing matches these filters.</p>
@@ -206,7 +1181,10 @@ Automated Profile Deletions (Hard Deletes): Profile Sync Deletions automatically
 <tr><td>GitHub</td><td><a href="https://raw.githubusercontent.com/github/rest-api-description/main/descriptions/api.github.com/api.github.com.json" rel="noopener">GitHub REST API (OpenAPI)</a></td><td>OpenAPI</td><td>1.1.4</td><td><time datetime="2026-12-05">2026-12-05</time></td><td><span class="status ok">ok</span></td></tr>
 <tr><td>Twilio</td><td><a href="https://raw.githubusercontent.com/twilio/twilio-oai/main/spec/json/twilio_api_v2010.json" rel="noopener">Twilio API v2010 (OpenAPI)</a></td><td>OpenAPI</td><td>1.0.0</td><td><time datetime="2026-12-04">2026-12-04</time></td><td><span class="status ok">ok</span></td></tr>
 <tr><td>Twilio</td><td><a href="https://raw.githubusercontent.com/twilio/twilio-oai/main/spec/json/twilio_messaging_v1.json" rel="noopener">Twilio Messaging v1 (OpenAPI)</a></td><td>OpenAPI</td><td>1.0.0</td><td><time datetime="2026-12-04">2026-12-04</time></td><td><span class="status ok">ok</span></td></tr>
-<tr><td>OpenAI</td><td><a href="https://raw.githubusercontent.com/openai/openai-openapi/master/openapi.yaml" rel="noopener">OpenAI API (OpenAPI)</a></td><td>OpenAPI</td><td>2.3.0</td><td><time datetime="2026-12-06">2026-12-06</time></td><td><span class="status ok">ok</span></td></tr>
+<tr><td>OpenAI</td><td><a href="https://raw.githubusercontent.com/openai/openai-openapi/master/openapi.yaml" rel="noopener">OpenAI API (OpenAPI)</a></td><td>OpenAPI</td><td>2.3.0</td><td><time datetime="2026-12-07">2026-12-07</time></td><td><span class="status ok">ok</span></td></tr>
+<tr><td>GitHub</td><td><a href="https://docs.github.com/public/fpt/schema.docs.graphql" rel="noopener">GitHub GraphQL API</a></td><td>GraphQL</td><td>—</td><td>—</td><td><span class="status ok">ok</span></td></tr>
+<tr><td>Shopify</td><td><a href="introspect+https://shopify.dev/admin-graphql-direct-proxy/{version}" rel="noopener">Shopify Admin GraphQL API</a></td><td>GraphQL</td><td>2027-01</td><td><time datetime="2026-12-07">2026-12-07</time></td><td><span class="status ok">ok</span></td></tr>
+<tr><td>Shopify</td><td><a href="introspect+https://shopify.dev/storefront-graphql-direct-proxy/{version}" rel="noopener">Shopify Storefront API</a></td><td>GraphQL</td><td>2027-01</td><td><time datetime="2026-12-07">2026-12-07</time></td><td><span class="status ok">ok</span></td></tr>
 <tr><td>GitHub</td><td><a href="https://github.blog/changelog/feed/" rel="noopener">GitHub changelog</a></td><td>Changelog</td><td>—</td><td><time datetime="2026-12-03">2026-12-03</time></td><td><span class="status ok">ok</span></td></tr>
 <tr><td>Twilio</td><td><a href="https://www.twilio.com/en-us/changelog/feed" rel="noopener">Twilio changelog</a></td><td>Changelog</td><td>—</td><td><time datetime="2026-12-03">2026-12-03</time></td><td><span class="status ok">ok</span></td></tr>
 <tr><td>Stripe</td><td><a href="https://docs.stripe.com/changelog" rel="noopener">Stripe changelog</a></td><td>Changelog</td><td>—</td><td>—</td><td><span class="status ok">ok</span></td></tr>
@@ -215,7 +1193,7 @@ Automated Profile Deletions (Hard Deletes): Profile Sync Deletions automatically
   </table></div>
   <footer>
     <p>Generated by Breakwater from vendors’ published OpenAPI descriptions and changelogs. Spec changes are found by diffing each day’s description against the previous one; changelog items are read for removals, deprecations and breaking changes.</p>
-    <p>Machine-readable: <a href="feed.json">feed.json</a> (JSON Feed 1.1, every entry under <code>_breakwater</code>) · <a href="atom.xml">atom.xml</a>.</p>
+    <p>Machine-readable: <a href="feed.json">feed.json</a> (JSON Feed 1.1, the entries above under <code>_breakwater</code>) · <a href="feed-all.json">feed-all.json</a> (every entry, which <code>breakwater feed check</code> reads) · <a href="atom.xml">atom.xml</a>.</p>
   </footer>
 </main>
 <script>

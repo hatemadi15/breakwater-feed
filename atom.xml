@@ -3,13 +3,207 @@
   <title>Breakwater change feed</title>
   <subtitle>Breaking changes in the APIs software depends on, found every day by diffing vendors’ published OpenAPI descriptions against the day before and reading their changelogs.</subtitle>
   <id>http://hatemmadi.me/breakwater-feed/atom.xml</id>
-  <updated>2026-12-05T00:00:00Z</updated>
+  <updated>2026-12-07T00:00:00Z</updated>
   <author><name>Breakwater</name><uri>http://hatemmadi.me/breakwater-feed/</uri></author>
   <generator>Breakwater</generator>
   <link rel="self" type="application/atom+xml" href="http://hatemmadi.me/breakwater-feed/atom.xml"/>
   <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/"/>
   <link rel="alternate" type="application/feed+json" href="http://hatemmadi.me/breakwater-feed/feed.json"/>
   <icon>http://hatemmadi.me/breakwater-feed/favicon.svg</icon>
+  <entry>
+    <id>urn:breakwater:c384f449dbbdebe2</id>
+    <title type="text">[Shopify] Enum value 'MetaobjectAdminAccess.PRIVATE' was removed (it was deprecated: Use MERCHANT_READ instead. Removed in API version 2027-01.) (Shopify Admin GraphQL API 2026-10 → 2027-01)</title>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <published>2026-12-07T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-c384f449dbbdebe2"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Use MERCHANT_READ instead. Removed in API version 2027-01.
+API version 2026-10 → 2027-01</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:5103d57371fc4d4e</id>
+    <title type="text">[Shopify] Enum value 'MetaobjectAdminAccess.PUBLIC_READ' was removed (it was deprecated: Use MERCHANT_READ instead. Removed in API version 2027-01.) (Shopify Admin GraphQL API 2026-10 → 2027-01)</title>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <published>2026-12-07T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-5103d57371fc4d4e"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Use MERCHANT_READ instead. Removed in API version 2027-01.
+API version 2026-10 → 2027-01</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:76577735fb473331</id>
+    <title type="text">[Shopify] Field 'Mutation.marketCurrencySettingsUpdate' was removed (it was deprecated: Use `marketCreate` and `marketUpdate` for creating and updating market currency settings, respectively. Removed in API version 2027-01.) (Shopify Admin GraphQL API 2026-10 → 2027-01)</title>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <published>2026-12-07T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-76577735fb473331"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Use `marketCreate` and `marketUpdate` for creating and updating
+market currency settings, respectively. Removed in API version 2027-01.
+
+API version 2026-10 → 2027-01</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:dbd4a17bca0e04a5</id>
+    <title type="text">[Shopify] Field 'QueryRoot.automaticDiscounts' was removed (it was deprecated: Use `automaticDiscountNodes` instead. This will be removed in 2027-01.) (Shopify Admin GraphQL API 2026-10 → 2027-01)</title>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <published>2026-12-07T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-dbd4a17bca0e04a5"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Use `automaticDiscountNodes` instead. This will be removed in 2027-01.
+API version 2026-10 → 2027-01</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:fc0ec2beb73a372c</id>
+    <title type="text">[Shopify] Field 'StandardMetaobjectDefinitionFieldTemplate.visibleToStorefrontApi' was removed (it was deprecated: Access control at the metaobject field definition level is deprecated and will be removed in 2027-01. Use the access field on the definition instead.) (Shopify Admin GraphQL API 2026-10 → 2027-01)</title>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <published>2026-12-07T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-fc0ec2beb73a372c"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Access control at the metaobject field definition level is deprecated and will be removed in 2027-01. Use the access field on the definition instead.
+API version 2026-10 → 2027-01</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:da97bec69da4d479</id>
+    <title type="text">[Shopify] Input field 'CollectionSourceInclusionConditionInput.metafieldInteger' was removed (it was deprecated: Use `metafieldInt` instead. Integer metafields support values beyond the range of GraphQL's 32-bit `Int`. Removed as of the 2027-01 release.) (Shopify Admin GraphQL API 2026-10 → 2027-01)</title>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <published>2026-12-07T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-da97bec69da4d479"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Input field 'CollectionSourceInclusionConditionInput.metafieldInteger' was removed (it was deprecated: Use `metafieldInt` instead. Integer metafields support values beyond the range of GraphQL's 32-bit `Int`. Removed as of the 2027-01 release.) (Shopify Admin GraphQL API 2026-10 → 2027-01)
+API version 2026-10 → 2027-01</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:99b8673e231e1a4b</id>
+    <title type="text">[Shopify] Input field 'CollectionSourceInclusionConditionUpdateInput.metafieldInteger' was removed (it was deprecated: Use `metafieldInt` instead. Integer metafields support values beyond the range of GraphQL's 32-bit `Int`. Removed as of the 2027-01 release.) (Shopify Admin GraphQL API 2026-10 → 2027-01)</title>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <published>2026-12-07T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-99b8673e231e1a4b"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Input field 'CollectionSourceInclusionConditionUpdateInput.metafieldInteger' was removed (it was deprecated: Use `metafieldInt` instead. Integer metafields support values beyond the range of GraphQL's 32-bit `Int`. Removed as of the 2027-01 release.) (Shopify Admin GraphQL API 2026-10 → 2027-01)
+API version 2026-10 → 2027-01</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:30197116caa78066</id>
+    <title type="text">[Shopify] Type 'CollectionSourceInclusionConditionMetafieldInteger' was removed (Shopify Admin GraphQL API 2026-10 → 2027-01)</title>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <published>2026-12-07T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-30197116caa78066"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'CollectionSourceInclusionConditionMetafieldInteger' was removed (Shopify Admin GraphQL API 2026-10 → 2027-01)
+API version 2026-10 → 2027-01</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:fc9bb20c21f5ba68</id>
+    <title type="text">[Shopify] Type 'CollectionSourceInclusionConditionMetafieldIntegerInput' was removed (Shopify Admin GraphQL API 2026-10 → 2027-01)</title>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <published>2026-12-07T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-fc9bb20c21f5ba68"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'CollectionSourceInclusionConditionMetafieldIntegerInput' was removed (Shopify Admin GraphQL API 2026-10 → 2027-01)
+API version 2026-10 → 2027-01</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:33b0649311b4fe7b</id>
+    <title type="text">[Shopify] Type 'CollectionSourceInclusionConditionMetafieldIntegerRelation' was removed (Shopify Admin GraphQL API 2026-10 → 2027-01)</title>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <published>2026-12-07T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-33b0649311b4fe7b"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'CollectionSourceInclusionConditionMetafieldIntegerRelation' was removed (Shopify Admin GraphQL API 2026-10 → 2027-01)
+API version 2026-10 → 2027-01</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:5697905479d47f99</id>
+    <title type="text">[Shopify] Type 'CollectionSourceInclusionConditionUpdateMetafieldIntegerInput' was removed (Shopify Admin GraphQL API 2026-10 → 2027-01)</title>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <published>2026-12-07T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-5697905479d47f99"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'CollectionSourceInclusionConditionUpdateMetafieldIntegerInput' was removed (Shopify Admin GraphQL API 2026-10 → 2027-01)
+API version 2026-10 → 2027-01</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:ab3e844e9baecbf1</id>
+    <title type="text">[Shopify] Type 'DiscountAutomaticConnection' was removed (Shopify Admin GraphQL API 2026-10 → 2027-01)</title>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <published>2026-12-07T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-ab3e844e9baecbf1"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'DiscountAutomaticConnection' was removed (Shopify Admin GraphQL API 2026-10 → 2027-01)
+API version 2026-10 → 2027-01</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:f7defc0ea7b48dbb</id>
+    <title type="text">[Shopify] Type 'DiscountAutomaticEdge' was removed (Shopify Admin GraphQL API 2026-10 → 2027-01)</title>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <published>2026-12-07T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-f7defc0ea7b48dbb"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'DiscountAutomaticEdge' was removed (Shopify Admin GraphQL API 2026-10 → 2027-01)
+API version 2026-10 → 2027-01</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:4dcb7ace333293f9</id>
+    <title type="text">[Shopify] Type 'MarketCurrencySettingsUpdatePayload' was removed (Shopify Admin GraphQL API 2026-10 → 2027-01)</title>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <published>2026-12-07T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-4dcb7ace333293f9"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'MarketCurrencySettingsUpdatePayload' was removed (Shopify Admin GraphQL API 2026-10 → 2027-01)
+API version 2026-10 → 2027-01</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:b8383bd312f58d79</id>
+    <title type="text">[Shopify] Type 'MarketCurrencySettingsUserError' was removed (Shopify Admin GraphQL API 2026-10 → 2027-01)</title>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <published>2026-12-07T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-b8383bd312f58d79"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'MarketCurrencySettingsUserError' was removed (Shopify Admin GraphQL API 2026-10 → 2027-01)
+API version 2026-10 → 2027-01</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:26ed31bedae683bd</id>
+    <title type="text">[Shopify] Type 'MarketCurrencySettingsUserErrorCode' was removed (Shopify Admin GraphQL API 2026-10 → 2027-01)</title>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <published>2026-12-07T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-26ed31bedae683bd"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'MarketCurrencySettingsUserErrorCode' was removed (Shopify Admin GraphQL API 2026-10 → 2027-01)
+API version 2026-10 → 2027-01</content>
+  </entry>
   <entry>
     <id>urn:breakwater:0c2f00d17393363f</id>
     <title type="text">[Twilio] Twilio Notify end of life moves to October 31, 2027</title>
@@ -40,5 +234,728 @@ For push notifications, the replacement is the new Push Notifications API, now i
 
 -
 Automated Profile Deletions (Hard Deletes): Profile Sync Deletions automatically propagates profile deletion requests from Segment to the connected warehouse. This ensures that when a profile is permanently deleted in Segment (such as for a GDPR &quot;Right to be Forgotten&quot; request), all associated data in your Profile Sync tables is permanently removed. This encompasses a</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:65136e45f1b1a88d</id>
+    <title type="text">[Shopify] Enum value 'InventoryAdjustQuantitiesUserErrorCode.ITEM_NOT_STOCKED_AT_LOCATION' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</title>
+    <updated>2026-10-01T00:00:00Z</updated>
+    <published>2026-10-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-65136e45f1b1a88d"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Enum value 'InventoryAdjustQuantitiesUserErrorCode.ITEM_NOT_STOCKED_AT_LOCATION' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)
+API version 2026-07 → 2026-10</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:b6a43cbba8f26a37</id>
+    <title type="text">[Shopify] Enum value 'InventoryMoveQuantitiesUserErrorCode.ITEM_NOT_STOCKED_AT_LOCATION' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</title>
+    <updated>2026-10-01T00:00:00Z</updated>
+    <published>2026-10-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-b6a43cbba8f26a37"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Enum value 'InventoryMoveQuantitiesUserErrorCode.ITEM_NOT_STOCKED_AT_LOCATION' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)
+API version 2026-07 → 2026-10</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:b59a7374515cfaab</id>
+    <title type="text">[Shopify] Enum value 'InventorySetOnHandQuantitiesUserErrorCode.ITEM_NOT_STOCKED_AT_LOCATION' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</title>
+    <updated>2026-10-01T00:00:00Z</updated>
+    <published>2026-10-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-b59a7374515cfaab"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Enum value 'InventorySetOnHandQuantitiesUserErrorCode.ITEM_NOT_STOCKED_AT_LOCATION' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)
+API version 2026-07 → 2026-10</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:177c5288707fe2c6</id>
+    <title type="text">[Shopify] Enum value 'InventorySetQuantitiesUserErrorCode.ITEM_NOT_STOCKED_AT_LOCATION' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</title>
+    <updated>2026-10-01T00:00:00Z</updated>
+    <published>2026-10-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-177c5288707fe2c6"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Enum value 'InventorySetQuantitiesUserErrorCode.ITEM_NOT_STOCKED_AT_LOCATION' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)
+API version 2026-07 → 2026-10</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:73a87eabc7b4d76f</id>
+    <title type="text">[Shopify] Field 'DraftOrderDiscountNotAppliedWarning.priceRule' was removed (it was deprecated: Use discountCode and discountTitle instead. This field will be removed in 2026-10.) (Shopify Admin GraphQL API 2026-07 → 2026-10)</title>
+    <updated>2026-10-01T00:00:00Z</updated>
+    <published>2026-10-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-73a87eabc7b4d76f"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Use discountCode and discountTitle instead. This field will be removed in 2026-10.
+API version 2026-07 → 2026-10</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:dc37680327844453</id>
+    <title type="text">[Shopify] Field 'ShopPayPaymentRequestSession.paymentRequest' changed type from 'ShopPayPaymentRequest!' to 'ShopPayPaymentRequest' (Shopify Storefront API 2026-07 → 2026-10)</title>
+    <updated>2026-10-01T00:00:00Z</updated>
+    <published>2026-10-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-dc37680327844453"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Field 'ShopPayPaymentRequestSession.paymentRequest' changed type from 'ShopPayPaymentRequest!' to 'ShopPayPaymentRequest' (Shopify Storefront API 2026-07 → 2026-10)
+API version 2026-07 → 2026-10</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:a73d1d570ef7665c</id>
+    <title type="text">[Shopify] Type 'PriceRule' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</title>
+    <updated>2026-10-01T00:00:00Z</updated>
+    <published>2026-10-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-a73d1d570ef7665c"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'PriceRule' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)
+API version 2026-07 → 2026-10</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:3c56187e049c5b0b</id>
+    <title type="text">[Shopify] Type 'PriceRuleAllocationMethod' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</title>
+    <updated>2026-10-01T00:00:00Z</updated>
+    <published>2026-10-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-3c56187e049c5b0b"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'PriceRuleAllocationMethod' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)
+API version 2026-07 → 2026-10</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:20d1b6b44523c2ea</id>
+    <title type="text">[Shopify] Type 'PriceRuleCustomerSelection' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</title>
+    <updated>2026-10-01T00:00:00Z</updated>
+    <published>2026-10-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-20d1b6b44523c2ea"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'PriceRuleCustomerSelection' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)
+API version 2026-07 → 2026-10</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:3ba61b9887bfe596</id>
+    <title type="text">[Shopify] Type 'PriceRuleDiscountCode' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</title>
+    <updated>2026-10-01T00:00:00Z</updated>
+    <published>2026-10-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-3ba61b9887bfe596"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'PriceRuleDiscountCode' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)
+API version 2026-07 → 2026-10</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:f33b7551219a76e9</id>
+    <title type="text">[Shopify] Type 'PriceRuleDiscountCodeConnection' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</title>
+    <updated>2026-10-01T00:00:00Z</updated>
+    <published>2026-10-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-f33b7551219a76e9"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'PriceRuleDiscountCodeConnection' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)
+API version 2026-07 → 2026-10</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:d0a0334575d87840</id>
+    <title type="text">[Shopify] Type 'PriceRuleDiscountCodeEdge' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</title>
+    <updated>2026-10-01T00:00:00Z</updated>
+    <published>2026-10-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-d0a0334575d87840"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'PriceRuleDiscountCodeEdge' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)
+API version 2026-07 → 2026-10</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:0883faed8befde3c</id>
+    <title type="text">[Shopify] Type 'PriceRuleEntitlementToPrerequisiteQuantityRatio' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</title>
+    <updated>2026-10-01T00:00:00Z</updated>
+    <published>2026-10-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-0883faed8befde3c"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'PriceRuleEntitlementToPrerequisiteQuantityRatio' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)
+API version 2026-07 → 2026-10</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:e1ef57b0bc05dfd1</id>
+    <title type="text">[Shopify] Type 'PriceRuleFeature' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</title>
+    <updated>2026-10-01T00:00:00Z</updated>
+    <published>2026-10-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-e1ef57b0bc05dfd1"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'PriceRuleFeature' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)
+API version 2026-07 → 2026-10</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:8cbd89c1545ee0a5</id>
+    <title type="text">[Shopify] Type 'PriceRuleFixedAmountValue' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</title>
+    <updated>2026-10-01T00:00:00Z</updated>
+    <published>2026-10-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-8cbd89c1545ee0a5"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'PriceRuleFixedAmountValue' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)
+API version 2026-07 → 2026-10</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:2c2674ca5a3b5dd9</id>
+    <title type="text">[Shopify] Type 'PriceRuleItemEntitlements' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</title>
+    <updated>2026-10-01T00:00:00Z</updated>
+    <published>2026-10-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-2c2674ca5a3b5dd9"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'PriceRuleItemEntitlements' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)
+API version 2026-07 → 2026-10</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:51f211214fd68e32</id>
+    <title type="text">[Shopify] Type 'PriceRuleLineItemPrerequisites' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</title>
+    <updated>2026-10-01T00:00:00Z</updated>
+    <published>2026-10-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-51f211214fd68e32"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'PriceRuleLineItemPrerequisites' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)
+API version 2026-07 → 2026-10</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:7995533f2a79b212</id>
+    <title type="text">[Shopify] Type 'PriceRuleMoneyRange' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</title>
+    <updated>2026-10-01T00:00:00Z</updated>
+    <published>2026-10-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-7995533f2a79b212"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'PriceRuleMoneyRange' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)
+API version 2026-07 → 2026-10</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:1922c3c4caa27bef</id>
+    <title type="text">[Shopify] Type 'PriceRulePercentValue' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</title>
+    <updated>2026-10-01T00:00:00Z</updated>
+    <published>2026-10-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-1922c3c4caa27bef"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'PriceRulePercentValue' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)
+API version 2026-07 → 2026-10</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:4cb3dde38dcf17c5</id>
+    <title type="text">[Shopify] Type 'PriceRulePrerequisiteToEntitlementQuantityRatio' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</title>
+    <updated>2026-10-01T00:00:00Z</updated>
+    <published>2026-10-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-4cb3dde38dcf17c5"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'PriceRulePrerequisiteToEntitlementQuantityRatio' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)
+API version 2026-07 → 2026-10</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:21d1d3614d6ad2f6</id>
+    <title type="text">[Shopify] Type 'PriceRuleQuantityRange' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</title>
+    <updated>2026-10-01T00:00:00Z</updated>
+    <published>2026-10-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-21d1d3614d6ad2f6"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'PriceRuleQuantityRange' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)
+API version 2026-07 → 2026-10</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:14a6c0d96158a1c2</id>
+    <title type="text">[Shopify] Type 'PriceRuleShareableUrl' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</title>
+    <updated>2026-10-01T00:00:00Z</updated>
+    <published>2026-10-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-14a6c0d96158a1c2"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'PriceRuleShareableUrl' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)
+API version 2026-07 → 2026-10</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:459aa8666d11723b</id>
+    <title type="text">[Shopify] Type 'PriceRuleShareableUrlTargetType' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</title>
+    <updated>2026-10-01T00:00:00Z</updated>
+    <published>2026-10-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-459aa8666d11723b"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'PriceRuleShareableUrlTargetType' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)
+API version 2026-07 → 2026-10</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:20f4a4dadc1ef20e</id>
+    <title type="text">[Shopify] Type 'PriceRuleShippingLineEntitlements' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</title>
+    <updated>2026-10-01T00:00:00Z</updated>
+    <published>2026-10-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-20f4a4dadc1ef20e"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'PriceRuleShippingLineEntitlements' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)
+API version 2026-07 → 2026-10</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:1403d92ccc334c46</id>
+    <title type="text">[Shopify] Type 'PriceRuleStatus' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</title>
+    <updated>2026-10-01T00:00:00Z</updated>
+    <published>2026-10-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-1403d92ccc334c46"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'PriceRuleStatus' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)
+API version 2026-07 → 2026-10</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:3b72e6ad3b76e806</id>
+    <title type="text">[Shopify] Type 'PriceRuleTarget' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</title>
+    <updated>2026-10-01T00:00:00Z</updated>
+    <published>2026-10-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-3b72e6ad3b76e806"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'PriceRuleTarget' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)
+API version 2026-07 → 2026-10</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:63c5f85a15042a0c</id>
+    <title type="text">[Shopify] Type 'PriceRuleTrait' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</title>
+    <updated>2026-10-01T00:00:00Z</updated>
+    <published>2026-10-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-63c5f85a15042a0c"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'PriceRuleTrait' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)
+API version 2026-07 → 2026-10</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:414f46555dc093cf</id>
+    <title type="text">[Shopify] Type 'PriceRuleValidityPeriod' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</title>
+    <updated>2026-10-01T00:00:00Z</updated>
+    <published>2026-10-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-414f46555dc093cf"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'PriceRuleValidityPeriod' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)
+API version 2026-07 → 2026-10</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:9da15dfd1cd12cb6</id>
+    <title type="text">[Shopify] Type 'PriceRuleValue' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)</title>
+    <updated>2026-10-01T00:00:00Z</updated>
+    <published>2026-10-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-9da15dfd1cd12cb6"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'PriceRuleValue' was removed (Shopify Admin GraphQL API 2026-07 → 2026-10)
+API version 2026-07 → 2026-10</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:d728d918e63b8773</id>
+    <title type="text">[Shopify] Field 'Mutation.inventorySetScheduledChanges' was removed (it was deprecated: Scheduled changes will be phased out in 2026-07.) (Shopify Admin GraphQL API 2026-04 → 2026-07)</title>
+    <updated>2026-07-01T00:00:00Z</updated>
+    <published>2026-07-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-d728d918e63b8773"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Scheduled changes will be phased out in 2026-07.
+API version 2026-04 → 2026-07</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:b58347db097fdc62</id>
+    <title type="text">[Shopify] Input field 'RemoteAuthorizeNetCustomerPaymentProfileInput.customerPaymentProfileId' changed type from 'String' to 'String!' (Shopify Admin GraphQL API 2026-04 → 2026-07)</title>
+    <updated>2026-07-01T00:00:00Z</updated>
+    <published>2026-07-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-b58347db097fdc62"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Input field 'RemoteAuthorizeNetCustomerPaymentProfileInput.customerPaymentProfileId' changed type from 'String' to 'String!' (Shopify Admin GraphQL API 2026-04 → 2026-07)
+API version 2026-04 → 2026-07</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:95746e2d6af925d8</id>
+    <title type="text">[Shopify] Input field 'RemoteBraintreePaymentMethodInput.paymentMethodToken' changed type from 'String' to 'String!' (Shopify Admin GraphQL API 2026-04 → 2026-07)</title>
+    <updated>2026-07-01T00:00:00Z</updated>
+    <published>2026-07-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-95746e2d6af925d8"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Input field 'RemoteBraintreePaymentMethodInput.paymentMethodToken' changed type from 'String' to 'String!' (Shopify Admin GraphQL API 2026-04 → 2026-07)
+API version 2026-04 → 2026-07</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:af74e118f9ce59d6</id>
+    <title type="text">[Shopify] Input field 'RemoteStripePaymentMethodInput.paymentMethodId' changed type from 'String' to 'String!' (Shopify Admin GraphQL API 2026-04 → 2026-07)</title>
+    <updated>2026-07-01T00:00:00Z</updated>
+    <published>2026-07-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-af74e118f9ce59d6"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Input field 'RemoteStripePaymentMethodInput.paymentMethodId' changed type from 'String' to 'String!' (Shopify Admin GraphQL API 2026-04 → 2026-07)
+API version 2026-04 → 2026-07</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:0d391a91cea009da</id>
+    <title type="text">[Shopify] Type 'InventoryScheduledChangeInput' was removed (Shopify Admin GraphQL API 2026-04 → 2026-07)</title>
+    <updated>2026-07-01T00:00:00Z</updated>
+    <published>2026-07-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-0d391a91cea009da"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'InventoryScheduledChangeInput' was removed (Shopify Admin GraphQL API 2026-04 → 2026-07)
+API version 2026-04 → 2026-07</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:414ea4db325cfc99</id>
+    <title type="text">[Shopify] Type 'InventoryScheduledChangeItemInput' was removed (Shopify Admin GraphQL API 2026-04 → 2026-07)</title>
+    <updated>2026-07-01T00:00:00Z</updated>
+    <published>2026-07-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-414ea4db325cfc99"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'InventoryScheduledChangeItemInput' was removed (Shopify Admin GraphQL API 2026-04 → 2026-07)
+API version 2026-04 → 2026-07</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:571b61f93be1aa19</id>
+    <title type="text">[Shopify] Type 'InventorySetScheduledChangesInput' was removed (Shopify Admin GraphQL API 2026-04 → 2026-07)</title>
+    <updated>2026-07-01T00:00:00Z</updated>
+    <published>2026-07-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-571b61f93be1aa19"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'InventorySetScheduledChangesInput' was removed (Shopify Admin GraphQL API 2026-04 → 2026-07)
+API version 2026-04 → 2026-07</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:e352013b4f667dcb</id>
+    <title type="text">[Shopify] Type 'InventorySetScheduledChangesPayload' was removed (Shopify Admin GraphQL API 2026-04 → 2026-07)</title>
+    <updated>2026-07-01T00:00:00Z</updated>
+    <published>2026-07-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-e352013b4f667dcb"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'InventorySetScheduledChangesPayload' was removed (Shopify Admin GraphQL API 2026-04 → 2026-07)
+API version 2026-04 → 2026-07</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:7bd7ad991c6e023c</id>
+    <title type="text">[Shopify] Type 'InventorySetScheduledChangesUserError' was removed (Shopify Admin GraphQL API 2026-04 → 2026-07)</title>
+    <updated>2026-07-01T00:00:00Z</updated>
+    <published>2026-07-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-7bd7ad991c6e023c"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'InventorySetScheduledChangesUserError' was removed (Shopify Admin GraphQL API 2026-04 → 2026-07)
+API version 2026-04 → 2026-07</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:6a174b2bfcee96ae</id>
+    <title type="text">[Shopify] Type 'InventorySetScheduledChangesUserErrorCode' was removed (Shopify Admin GraphQL API 2026-04 → 2026-07)</title>
+    <updated>2026-07-01T00:00:00Z</updated>
+    <published>2026-07-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-6a174b2bfcee96ae"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'InventorySetScheduledChangesUserErrorCode' was removed (Shopify Admin GraphQL API 2026-04 → 2026-07)
+API version 2026-04 → 2026-07</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:dff89f80fda6f335</id>
+    <title type="text">[Shopify] Argument 'leaveLegacyModeProfiles' was removed from field 'Mutation.deliveryProfileUpdate' (it was deprecated: Legacy mode profiles are no longer supported. This will be removed in 2026-04.) (Shopify Admin GraphQL API 2026-01 → 2026-04)</title>
+    <updated>2026-04-01T00:00:00Z</updated>
+    <published>2026-04-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-dff89f80fda6f335"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Argument 'leaveLegacyModeProfiles' was removed from field 'Mutation.deliveryProfileUpdate' (it was deprecated: Legacy mode profiles are no longer supported. This will be removed in 2026-04.) (Shopify Admin GraphQL API 2026-01 → 2026-04)
+API version 2026-01 → 2026-04</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:5407a4f2979e322c</id>
+    <title type="text">[Shopify] Argument 'permitsSkuSharing' was removed from field 'Mutation.fulfillmentServiceCreate' (it was deprecated: Fulfillment services are all migrating to permit SKU sharing. Setting permits SKU sharing to false [is no longer supported](https://shopify.dev/changelog/setting-permitsskusharing-argument-to-false-when-creating-a-fulfillment-service-returns-an-error). As of API version `2026-04` this argument will be removed.) (Shopify Admin GraphQL API 2026-01 → 2026-04)</title>
+    <updated>2026-04-01T00:00:00Z</updated>
+    <published>2026-04-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-5407a4f2979e322c"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Argument 'permitsSkuSharing' was removed from field 'Mutation.fulfillmentServiceCreate' (it was deprecated: Fulfillment services are all migrating to permit SKU sharing. Setting permits SKU sharing to false [is no longer supported](https://shopify.dev/changelog/setting-permitsskusharing-argument-to-false-when-creating-a-fulfillment-service-returns-an-error). As of API version `2026-04` this argument will be removed.) (Shopify Admin GraphQL API 2026-01 → 2026-04)
+API version 2026-01 → 2026-04</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:5ce38eee8b101d2c</id>
+    <title type="text">[Shopify] Argument 'permitsSkuSharing' was removed from field 'Mutation.fulfillmentServiceUpdate' (it was deprecated: Fulfillment services are all migrating to permit SKU sharing. Setting `permitsSkuSharing` to false is no longer supported. As of API version `2026-04` this argument will be removed.) (Shopify Admin GraphQL API 2026-01 → 2026-04)</title>
+    <updated>2026-04-01T00:00:00Z</updated>
+    <published>2026-04-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-5ce38eee8b101d2c"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Argument 'permitsSkuSharing' was removed from field 'Mutation.fulfillmentServiceUpdate' (it was deprecated: Fulfillment services are all migrating to permit SKU sharing. Setting `permitsSkuSharing` to false is no longer supported. As of API version `2026-04` this argument will be removed.) (Shopify Admin GraphQL API 2026-01 → 2026-04)
+API version 2026-01 → 2026-04</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:86dfd2c67afabe01</id>
+    <title type="text">[Shopify] Argument 'setting' was removed from field 'Mutation.deliverySettingUpdate' (Shopify Admin GraphQL API 2026-01 → 2026-04)</title>
+    <updated>2026-04-01T00:00:00Z</updated>
+    <published>2026-04-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-86dfd2c67afabe01"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Argument 'setting' was removed from field 'Mutation.deliverySettingUpdate' (Shopify Admin GraphQL API 2026-01 → 2026-04)
+API version 2026-01 → 2026-04</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:919788795edd9e96</id>
+    <title type="text">[Shopify] Field 'DeliveryProfile.legacyMode' was removed (it was deprecated: Legacy mode profiles are no longer supported. This will be removed in 2026-04.) (Shopify Admin GraphQL API 2026-01 → 2026-04)</title>
+    <updated>2026-04-01T00:00:00Z</updated>
+    <published>2026-04-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-919788795edd9e96"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Legacy mode profiles are no longer supported. This will be removed in 2026-04.
+API version 2026-01 → 2026-04</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:9c5c41b0eb08cd29</id>
+    <title type="text">[Shopify] Field 'DeliverySettingUpdatePayload.setting' was removed (Shopify Admin GraphQL API 2026-01 → 2026-04)</title>
+    <updated>2026-04-01T00:00:00Z</updated>
+    <published>2026-04-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-9c5c41b0eb08cd29"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Field 'DeliverySettingUpdatePayload.setting' was removed (Shopify Admin GraphQL API 2026-01 → 2026-04)
+API version 2026-01 → 2026-04</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:49b9691afee960cf</id>
+    <title type="text">[Shopify] Field 'FulfillmentOrderCancelPayload.userErrors' changed type from '[UserError!]!' to '[FulfillmentOrderCancelError!]!' (Shopify Admin GraphQL API 2026-01 → 2026-04)</title>
+    <updated>2026-04-01T00:00:00Z</updated>
+    <published>2026-04-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-49b9691afee960cf"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Field 'FulfillmentOrderCancelPayload.userErrors' changed type from '[UserError!]!' to '[FulfillmentOrderCancelError!]!' (Shopify Admin GraphQL API 2026-01 → 2026-04)
+API version 2026-01 → 2026-04</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:8514676373a1fbc3</id>
+    <title type="text">[Shopify] Field 'FulfillmentOrderMovePayload.userErrors' changed type from '[UserError!]!' to '[FulfillmentOrderMoveFulfillmentOrderMoveUserError!]!' (Shopify Admin GraphQL API 2026-01 → 2026-04)</title>
+    <updated>2026-04-01T00:00:00Z</updated>
+    <published>2026-04-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-8514676373a1fbc3"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Field 'FulfillmentOrderMovePayload.userErrors' changed type from '[UserError!]!' to '[FulfillmentOrderMoveFulfillmentOrderMoveUserError!]!' (Shopify Admin GraphQL API 2026-01 → 2026-04)
+API version 2026-01 → 2026-04</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:58f12edf9f82182b</id>
+    <title type="text">[Shopify] Field 'FulfillmentService.permitsSkuSharing' was removed (it was deprecated: Fulfillment services are all migrating to permit SKU sharing. Setting permits SKU sharing to false [is no longer supported](https://shopify.dev/changelog/setting-permitsskusharing-argument-to-false-when-creating-a-fulfillment-service-returns-an-error). As of API version `2026-04` this field will be removed.) (Shopify Admin GraphQL API 2026-01 → 2026-04)</title>
+    <updated>2026-04-01T00:00:00Z</updated>
+    <published>2026-04-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-58f12edf9f82182b"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Fulfillment services are all migrating to permit SKU sharing.
+Setting permits SKU sharing to false [is no longer supported](https://shopify.dev/changelog/setting-permitsskusharing-argument-to-false-when-creating-a-fulfillment-service-returns-an-error).
+As of API version `2026-04` this field will be removed.
+
+API version 2026-01 → 2026-04</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:9989bfc49c58f9a1</id>
+    <title type="text">[Shopify] Field 'QueryRoot.deliverySettings' was removed (Shopify Admin GraphQL API 2026-01 → 2026-04)</title>
+    <updated>2026-04-01T00:00:00Z</updated>
+    <published>2026-04-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-9989bfc49c58f9a1"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Field 'QueryRoot.deliverySettings' was removed (Shopify Admin GraphQL API 2026-01 → 2026-04)
+API version 2026-01 → 2026-04</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:58e1c32c1cb39b5d</id>
+    <title type="text">[Shopify] Field 'ShopPolicy.createdAt' changed type from 'Date!' to 'DateTime!' (Shopify Admin GraphQL API 2026-01 → 2026-04)</title>
+    <updated>2026-04-01T00:00:00Z</updated>
+    <published>2026-04-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-58e1c32c1cb39b5d"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Field 'ShopPolicy.createdAt' changed type from 'Date!' to 'DateTime!' (Shopify Admin GraphQL API 2026-01 → 2026-04)
+API version 2026-01 → 2026-04</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:72f0813350558362</id>
+    <title type="text">[Shopify] Field 'ShopPolicy.updatedAt' changed type from 'Date!' to 'DateTime!' (Shopify Admin GraphQL API 2026-01 → 2026-04)</title>
+    <updated>2026-04-01T00:00:00Z</updated>
+    <published>2026-04-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-72f0813350558362"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Field 'ShopPolicy.updatedAt' changed type from 'Date!' to 'DateTime!' (Shopify Admin GraphQL API 2026-01 → 2026-04)
+API version 2026-01 → 2026-04</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:4456d31cbe484bfc</id>
+    <title type="text">[Shopify] Field 'ShopifyPaymentsDispute.evidenceDueBy' changed type from 'Date' to 'DateTime' (Shopify Admin GraphQL API 2026-01 → 2026-04)</title>
+    <updated>2026-04-01T00:00:00Z</updated>
+    <published>2026-04-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-4456d31cbe484bfc"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Field 'ShopifyPaymentsDispute.evidenceDueBy' changed type from 'Date' to 'DateTime' (Shopify Admin GraphQL API 2026-01 → 2026-04)
+API version 2026-01 → 2026-04</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:5e79623b635c7564</id>
+    <title type="text">[Shopify] Field 'ShopifyPaymentsDispute.evidenceSentOn' changed type from 'Date' to 'DateTime' (Shopify Admin GraphQL API 2026-01 → 2026-04)</title>
+    <updated>2026-04-01T00:00:00Z</updated>
+    <published>2026-04-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-5e79623b635c7564"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Field 'ShopifyPaymentsDispute.evidenceSentOn' changed type from 'Date' to 'DateTime' (Shopify Admin GraphQL API 2026-01 → 2026-04)
+API version 2026-01 → 2026-04</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:c49bc1a7c3d662a3</id>
+    <title type="text">[Shopify] Field 'ShopifyPaymentsDispute.finalizedOn' changed type from 'Date' to 'DateTime' (Shopify Admin GraphQL API 2026-01 → 2026-04)</title>
+    <updated>2026-04-01T00:00:00Z</updated>
+    <published>2026-04-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-c49bc1a7c3d662a3"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Field 'ShopifyPaymentsDispute.finalizedOn' changed type from 'Date' to 'DateTime' (Shopify Admin GraphQL API 2026-01 → 2026-04)
+API version 2026-01 → 2026-04</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:9610a3f6421da025</id>
+    <title type="text">[Shopify] Input field 'InventoryQuantityInput.compareQuantity' was removed (it was deprecated: Use `changeFromQuantity` instead. This will be removed in 2026-04.) (Shopify Admin GraphQL API 2026-01 → 2026-04)</title>
+    <updated>2026-04-01T00:00:00Z</updated>
+    <published>2026-04-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-9610a3f6421da025"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Input field 'InventoryQuantityInput.compareQuantity' was removed (it was deprecated: Use `changeFromQuantity` instead. This will be removed in 2026-04.) (Shopify Admin GraphQL API 2026-01 → 2026-04)
+API version 2026-01 → 2026-04</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:13e8a9473d02ed90</id>
+    <title type="text">[Shopify] Input field 'InventorySetQuantitiesInput.ignoreCompareQuantity' was removed (it was deprecated: Instead of opting out of quantity comparison checks by passing in `ignoreCompareQuantity: true`, you can now opt out by explicitly passing in a null value to `InventoryQuantityInput.changeFromQuantity`. This field will be removed in `2026-04`.) (Shopify Admin GraphQL API 2026-01 → 2026-04)</title>
+    <updated>2026-04-01T00:00:00Z</updated>
+    <published>2026-04-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-13e8a9473d02ed90"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Input field 'InventorySetQuantitiesInput.ignoreCompareQuantity' was removed (it was deprecated: Instead of opting out of quantity comparison checks by passing in `ignoreCompareQuantity: true`, you can now opt out by explicitly passing in a null value to `InventoryQuantityInput.changeFromQuantity`. This field will be removed in `2026-04`.) (Shopify Admin GraphQL API 2026-01 → 2026-04)
+API version 2026-01 → 2026-04</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:1f7e8a0a9d796880</id>
+    <title type="text">[Shopify] Type 'DeliveryLegacyModeBlocked' was removed (Shopify Admin GraphQL API 2026-01 → 2026-04)</title>
+    <updated>2026-04-01T00:00:00Z</updated>
+    <published>2026-04-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-1f7e8a0a9d796880"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'DeliveryLegacyModeBlocked' was removed (Shopify Admin GraphQL API 2026-01 → 2026-04)
+API version 2026-01 → 2026-04</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:6d6c0ccd71bf3518</id>
+    <title type="text">[Shopify] Type 'DeliveryLegacyModeBlockedReason' was removed (Shopify Admin GraphQL API 2026-01 → 2026-04)</title>
+    <updated>2026-04-01T00:00:00Z</updated>
+    <published>2026-04-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-6d6c0ccd71bf3518"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'DeliveryLegacyModeBlockedReason' was removed (Shopify Admin GraphQL API 2026-01 → 2026-04)
+API version 2026-01 → 2026-04</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:2e273cbaf2639ead</id>
+    <title type="text">[Shopify] Type 'DeliverySetting' was removed (Shopify Admin GraphQL API 2026-01 → 2026-04)</title>
+    <updated>2026-04-01T00:00:00Z</updated>
+    <published>2026-04-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-2e273cbaf2639ead"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'DeliverySetting' was removed (Shopify Admin GraphQL API 2026-01 → 2026-04)
+API version 2026-01 → 2026-04</content>
+  </entry>
+  <entry>
+    <id>urn:breakwater:1ad9e4234e99fe22</id>
+    <title type="text">[Shopify] Type 'DeliverySettingInput' was removed (Shopify Admin GraphQL API 2026-01 → 2026-04)</title>
+    <updated>2026-04-01T00:00:00Z</updated>
+    <published>2026-04-01T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="http://hatemmadi.me/breakwater-feed/#c-1ad9e4234e99fe22"/>
+    <link rel="related" href="https://shopify.dev/docs/api/release-notes"/>
+    <category term="shopify" label="Shopify"/>
+    <category term="graphql-diff"/>
+    <content type="text">Type 'DeliverySettingInput' was removed (Shopify Admin GraphQL API 2026-01 → 2026-04)
+API version 2026-01 → 2026-04</content>
   </entry>
 </feed>
